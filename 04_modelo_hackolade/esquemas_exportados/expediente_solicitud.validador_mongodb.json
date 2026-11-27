@@ -1,0 +1,220 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "expediente_solicitud",
+    "description": "Seguimiento de una solicitud de cambio: datos de contexto y los tres eventos más recientes",
+    "required": [
+      "id_solicitud_cambio",
+      "periodo",
+      "estudiante",
+      "curso",
+      "seccion_origen",
+      "seccion_destino",
+      "motivo",
+      "estado_referencial",
+      "registrada_en",
+      "total_eventos",
+      "eventos_recientes",
+      "sincronizado_en"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "id_solicitud_cambio": {
+        "bsonType": "int",
+        "minimum": 1,
+        "description": "solicitud_cambio.id_solicitud_cambio en SQL Server"
+      },
+      "periodo": {
+        "bsonType": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}$"
+      },
+      "estudiante": {
+        "bsonType": "object",
+        "required": [
+          "codigo",
+          "nombre_completo"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "codigo": {
+            "bsonType": "string",
+            "pattern": "^E[0-9]{8}$"
+          },
+          "nombre_completo": {
+            "bsonType": "string",
+            "minLength": 3,
+            "maxLength": 181
+          }
+        }
+      },
+      "curso": {
+        "bsonType": "object",
+        "required": [
+          "codigo",
+          "nombre"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "codigo": {
+            "bsonType": "string",
+            "pattern": "^[A-Z]{3}[0-9]{3}$"
+          },
+          "nombre": {
+            "bsonType": "string",
+            "minLength": 3,
+            "maxLength": 150
+          }
+        }
+      },
+      "seccion_origen": {
+        "bsonType": "object",
+        "required": [
+          "id_seccion",
+          "codigo"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id_seccion": {
+            "bsonType": "int",
+            "minimum": 1
+          },
+          "codigo": {
+            "bsonType": "string",
+            "pattern": "^[A-Z][A-Z0-9][0-9]$"
+          }
+        }
+      },
+      "seccion_destino": {
+        "bsonType": "object",
+        "required": [
+          "id_seccion",
+          "codigo"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id_seccion": {
+            "bsonType": "int",
+            "minimum": 1
+          },
+          "codigo": {
+            "bsonType": "string",
+            "pattern": "^[A-Z][A-Z0-9][0-9]$"
+          }
+        }
+      },
+      "motivo": {
+        "bsonType": "object",
+        "required": [
+          "categoria",
+          "detalle"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "categoria": {
+            "enum": [
+              "TRABAJO",
+              "TRASLADO",
+              "SALUD",
+              "FAMILIAR",
+              "PREFERENCIA_HORARIO",
+              "GRUPO_DE_ESTUDIO",
+              "MODALIDAD",
+              "OTRO"
+            ]
+          },
+          "detalle": {
+            "bsonType": "string",
+            "minLength": 5,
+            "maxLength": 500
+          }
+        }
+      },
+      "estado_referencial": {
+        "enum": [
+          "PENDIENTE",
+          "APROBADA",
+          "RECHAZADA",
+          "CANCELADA"
+        ],
+        "description": "Copia del estado de SQL Server; la decisión se registra allá"
+      },
+      "registrada_en": {
+        "bsonType": "date"
+      },
+      "resuelta_en": {
+        "bsonType": "date"
+      },
+      "gestor_resolucion": {
+        "bsonType": "object",
+        "required": [
+          "codigo"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "codigo": {
+            "bsonType": "string",
+            "pattern": "^G[0-9]{3}$"
+          }
+        }
+      },
+      "total_eventos": {
+        "bsonType": "int",
+        "minimum": 1
+      },
+      "eventos_recientes": {
+        "bsonType": "array",
+        "description": "Subconjunto: como máximo los tres eventos más recientes; el historial completo está en evento_solicitud",
+        "minItems": 1,
+        "maxItems": 3,
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "secuencia",
+            "tipo",
+            "fecha",
+            "actor_rol",
+            "detalle"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "secuencia": {
+              "bsonType": "int",
+              "minimum": 1
+            },
+            "tipo": {
+              "enum": [
+                "REGISTRO",
+                "NOTIFICACION",
+                "APORTE_ACADEMICO",
+                "RESOLUCION",
+                "CANCELACION"
+              ]
+            },
+            "fecha": {
+              "bsonType": "date"
+            },
+            "actor_rol": {
+              "enum": [
+                "ESTUDIANTE",
+                "DOCENTE",
+                "GESTOR",
+                "SISTEMA"
+              ]
+            },
+            "detalle": {
+              "bsonType": "string",
+              "minLength": 5,
+              "maxLength": 600
+            }
+          }
+        }
+      },
+      "sincronizado_en": {
+        "bsonType": "date"
+      }
+    }
+  }
+}

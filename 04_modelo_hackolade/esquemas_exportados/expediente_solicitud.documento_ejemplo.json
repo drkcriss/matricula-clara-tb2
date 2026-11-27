@@ -1,0 +1,67 @@
+{
+  "id_solicitud_cambio": 1,
+  "periodo": "2025-20",
+  "estudiante": {
+    "codigo": "E20240361",
+    "nombre_completo": "Mateo Chávez Chávez"
+  },
+  "curso": {
+    "codigo": "PRG201",
+    "nombre": "Algoritmos y Estructuras de Datos"
+  },
+  "seccion_origen": {
+    "id_seccion": 21,
+    "codigo": "T02"
+  },
+  "seccion_destino": {
+    "id_seccion": 22,
+    "codigo": "M02"
+  },
+  "motivo": {
+    "categoria": "FAMILIAR",
+    "detalle": "Una responsabilidad familiar me impide asistir a las clases del día sábado."
+  },
+  "estado_referencial": "RECHAZADA",
+  "registrada_en": {
+    "$date": "2025-08-18T14:01:00Z"
+  },
+  "total_eventos": 5,
+  "eventos_recientes": [
+    {
+      "secuencia": 5,
+      "tipo": "NOTIFICACION",
+      "fecha": {
+        "$date": "2025-08-19T14:51:24Z"
+      },
+      "actor_rol": "SISTEMA",
+      "detalle": "Se notificó al estudiante el resultado de la solicitud."
+    },
+    {
+      "secuencia": 4,
+      "tipo": "RESOLUCION",
+      "fecha": {
+        "$date": "2025-08-19T14:51:07Z"
+      },
+      "actor_rol": "GESTOR",
+      "detalle": "El gestor rechazó la solicitud: La sección de destino no tiene vacantes disponibles."
+    },
+    {
+      "secuencia": 3,
+      "tipo": "APORTE_ACADEMICO",
+      "fecha": {
+        "$date": "2025-08-18T19:08:00Z"
+      },
+      "actor_rol": "DOCENTE",
+      "detalle": "El docente de la sección de origen aportó información académica para la revisión."
+    }
+  ],
+  "sincronizado_en": {
+    "$date": "2026-08-19T17:00:00Z"
+  },
+  "resuelta_en": {
+    "$date": "2025-08-19T14:51:07Z"
+  },
+  "gestor_resolucion": {
+    "codigo": "G001"
+  }
+}

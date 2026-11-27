@@ -1,0 +1,47 @@
+Matrícula Clara | TB2 | Modelo de documentos en Hackolade
+==========================================================
+
+ESTADO: GENERADO el 26 de noviembre de 2026 con Hackolade 9.0.1 (licencia de prueba), por línea de comandos.
+
+Qué hay aquí
+------------
+matricula_clara_mongodb.hck.json            Modelo editable. Se abre con Hackolade (File > Open).
+diagrama_documentos_hackolade.png           Diagrama del modelo (figura 12 del informe).
+matricula_clara_mongodb_documentacion.pdf   Documentación generada por Hackolade: diagrama, colecciones, campos y
+                                            JSON Schema de cada colección.
+script_generado_por_hackolade\              Script de MongoDB que Hackolade genera a partir del modelo
+                                            (para compararlo con ..\02_mongodb\01_crear_colecciones.js).
+esquemas_exportados\                        Insumos reales exportados desde MongoDB con exportar_esquemas.js:
+    <coleccion>.validador_mongodb.json      validador tal como lo aplica la base ($jsonSchema con bsonType)
+    <coleccion>.schema.json                 el mismo esquema en JSON Schema estándar (lo que lee Hackolade)
+    <coleccion>.documento_ejemplo.json      un documento real de la colección
+exportar_esquemas.js                        Vuelve a generar esos tres archivos por colección.
+
+Cómo se generó
+--------------
+1. Ingeniería inversa de los tres JSON Schema exportados desde la instancia de MongoDB:
+   "C:\Program Files\Hackolade\Hackolade.exe" revengjson --target=MONGODB ^
+       --files="<carpeta>\esquemas_exportados\*.schema.json" ^
+       --model="<carpeta>\matricula_clara_mongodb.hck.json" --container=matricula_clara_tb2
+2. JSON Schema estándar no distingue los tipos BSON. El script ..\09_fuentes\ajustar_modelo_hackolade.py devuelve
+   al modelo los tipos que aplica MongoDB (objectId, int32, double, date), tomados del validador de cada
+   colección; marca la validación como estricta con acción de error; agrega la relación
+   evento_solicitud.id_solicitud_cambio -> expediente_solicitud.id_solicitud_cambio (1 a 0..n), y coloca las tres
+   colecciones lado a lado en el diagrama.
+3. Documentación y diagrama:
+   Hackolade.exe gendoc --format=PDF --model="...\matricula_clara_mongodb.hck.json" --doc="...documentacion.pdf" --jsonSchema=true
+   El PNG del diagrama es la imagen que Hackolade incluye en esa documentación.
+4. Script de MongoDB generado por Hackolade:
+   Hackolade.exe forweng --model="...\matricula_clara_mongodb.hck.json" --outputType=script --format=shell --path="..."
+
+Qué muestra el diagrama
+-----------------------
+- oferta_seccion: curso, vacantes_referenciales, gestor_responsable y actividades_en_vivo como subdocumentos;
+  docentes, bloques y planes como arreglos de subdocumentos (patrón de documento embebido).
+- expediente_solicitud: estudiante, curso, seccion_origen, seccion_destino y motivo como subdocumentos;
+  eventos_recientes como arreglo de 1 a 3 elementos (patrón de subconjunto).
+- evento_solicitud: actor y aporte como subdocumentos; adjuntos como arreglo opcional.
+- Relación evento_solicitud -> expediente_solicitud por id_solicitud_cambio.
+
+Pendiente para el equipo: abrir el modelo en la interfaz de Hackolade y confirmar que se ve como el PNG. Se generó y
+se revisó por línea de comandos y con la documentación en PDF; no se abrió en la interfaz gráfica.

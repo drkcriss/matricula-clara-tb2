@@ -1,0 +1,1314 @@
+{
+    "modelName": "matricula_clara_mongodb",
+    "collections": [
+        {
+            "collectionName": "oferta_seccion",
+            "type": "object",
+            "properties": [
+                {
+                    "code": "",
+                    "name": "_id",
+                    "isActivated": true,
+                    "type": "objectId",
+                    "GUID": "49b94e36-aba7-499a-93dc-38da9a0f8f25",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "id_seccion",
+                    "isActivated": true,
+                    "type": "numeric",
+                    "minimum": 1,
+                    "description": "seccion.id_seccion en SQL Server",
+                    "GUID": "f5fe634d-a6c6-459f-8324-1b0d2c42b58e",
+                    "required": true,
+                    "mode": "integer32"
+                },
+                {
+                    "code": "",
+                    "name": "periodo",
+                    "isActivated": true,
+                    "type": "string",
+                    "pattern": "^[0-9]{4}-[0-9]{2}$",
+                    "GUID": "ae13f83c-1af2-46af-a0d7-28b65bd13431",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "curso",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^[A-Z]{3}[0-9]{3}$",
+                            "GUID": "1c0fc7d1-7af3-410e-ada0-07ebc353d477",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "nombre",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 3,
+                            "maxLength": 150,
+                            "GUID": "52d351f4-9e84-4002-84e6-74f0383d9bda",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "creditos",
+                            "isActivated": true,
+                            "type": "numeric",
+                            "minimum": 0.5,
+                            "maximum": 12,
+                            "GUID": "d7b24774-b39f-4447-b675-62d54a3d43e8",
+                            "required": true,
+                            "mode": "double"
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "e97a3d20-03f6-4c63-a612-97a26f2bd8bf",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "codigo_seccion",
+                    "isActivated": true,
+                    "type": "string",
+                    "pattern": "^[A-Z][A-Z0-9][0-9]$",
+                    "GUID": "2c9ab3b4-602b-49d6-b5e2-92cd08c51b00",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "tipo_dictado",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "SINCRONA",
+                        "ASINCRONA",
+                        "MIXTA"
+                    ],
+                    "GUID": "04f7335c-6ec2-4773-a4e4-edcb9aff6183",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "estado",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "BORRADOR",
+                        "ABIERTA",
+                        "CERRADA"
+                    ],
+                    "GUID": "55525847-e0b4-456d-9d5b-4ed15cba958e",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "capacidad",
+                    "isActivated": true,
+                    "type": "numeric",
+                    "minimum": 1,
+                    "GUID": "7009e4dd-f260-4e1d-b319-6d1d957b65d0",
+                    "required": true,
+                    "mode": "integer32"
+                },
+                {
+                    "code": "",
+                    "name": "vacantes_referenciales",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "valor",
+                            "isActivated": true,
+                            "type": "numeric",
+                            "minimum": 0,
+                            "GUID": "621ad38a-7e57-4782-8127-ccfb7b047368",
+                            "required": true,
+                            "mode": "integer32"
+                        },
+                        {
+                            "code": "",
+                            "name": "actualizado_en",
+                            "isActivated": true,
+                            "type": "date",
+                            "GUID": "9fdeb892-5958-470d-8153-a2ffadba08fb",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "description": "Copia informativa: no reserva vacantes; el cupo se confirma en SQL Server",
+                    "GUID": "a73aa53e-cd3a-49e9-9245-b3fef04605b7",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "docentes",
+                    "isActivated": true,
+                    "type": "array",
+                    "properties": [
+                        {
+                            "hackoladeMeta": {},
+                            "isActivated": true,
+                            "type": "document",
+                            "properties": [
+                                {
+                                    "code": "",
+                                    "name": "codigo",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "pattern": "^D[0-9]{4}$",
+                                    "GUID": "94f0a100-8927-46d3-8feb-02895dd29b70",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "nombre_completo",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "minLength": 3,
+                                    "maxLength": 181,
+                                    "GUID": "71cd2114-0f8f-4e01-bbed-142d71725d15",
+                                    "required": true
+                                }
+                            ],
+                            "additionalProperties": false,
+                            "GUID": "78319a3f-622a-4b1a-aff7-027d7b49bec6",
+                            "arrayItem": true
+                        }
+                    ],
+                    "additionalItems": true,
+                    "maxItems": 4,
+                    "GUID": "bb7b0514-b988-4cf5-83e5-00dd62ddb07d",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "bloques",
+                    "isActivated": true,
+                    "type": "array",
+                    "properties": [
+                        {
+                            "hackoladeMeta": {},
+                            "isActivated": true,
+                            "type": "document",
+                            "properties": [
+                                {
+                                    "code": "",
+                                    "name": "dia_semana",
+                                    "isActivated": true,
+                                    "type": "numeric",
+                                    "minimum": 1,
+                                    "maximum": 7,
+                                    "GUID": "6d4c477f-0fd4-49e1-88ac-627518a7e52d",
+                                    "required": true,
+                                    "mode": "integer32"
+                                },
+                                {
+                                    "code": "",
+                                    "name": "dia",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "enum": [
+                                        "lunes",
+                                        "martes",
+                                        "miércoles",
+                                        "jueves",
+                                        "viernes",
+                                        "sábado",
+                                        "domingo"
+                                    ],
+                                    "GUID": "676e31da-808d-44ec-a286-2c110e3fc8bf",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "hora_inicio",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+                                    "GUID": "ea710009-b44b-4a21-8c17-b2f65bc319da",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "hora_fin",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+                                    "GUID": "a0563dc5-08f2-4847-afcc-04f39ac262ad",
+                                    "required": true
+                                }
+                            ],
+                            "additionalProperties": false,
+                            "GUID": "0e6e182e-6c7e-48a4-a597-29fe96b55bc9",
+                            "arrayItem": true
+                        }
+                    ],
+                    "additionalItems": true,
+                    "maxItems": 7,
+                    "GUID": "5003bd7c-a77d-4217-850a-336aede5c02b",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "turno",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "MAÑANA",
+                        "TARDE",
+                        "NOCHE"
+                    ],
+                    "GUID": "c24d5138-86ed-4f3d-8d5e-f5f644dcfdcc",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "gestor_responsable",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^G[0-9]{3}$",
+                            "GUID": "12f725f2-bbd1-4ecc-8de1-f2cc2b63a31c",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "nombre_completo",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 3,
+                            "maxLength": 181,
+                            "GUID": "e95b6eaf-55de-4757-8694-23348a4463a0",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "d606c7fa-f362-4bff-bbc8-3d0496ac9277",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "planes",
+                    "isActivated": true,
+                    "type": "array",
+                    "properties": [
+                        {
+                            "hackoladeMeta": {},
+                            "isActivated": true,
+                            "type": "document",
+                            "properties": [
+                                {
+                                    "code": "",
+                                    "name": "plan",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "pattern": "^[A-Z]{3}-[0-9]{4}$",
+                                    "GUID": "9d67fbc7-044e-4cda-a481-975eaf81b752",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "ciclo_sugerido",
+                                    "isActivated": true,
+                                    "type": "numeric",
+                                    "minimum": 1,
+                                    "maximum": 14,
+                                    "GUID": "500ad1d6-d817-48f7-ac83-ad2c79b9cab5",
+                                    "required": true,
+                                    "mode": "integer32"
+                                },
+                                {
+                                    "code": "",
+                                    "name": "es_obligatorio",
+                                    "isActivated": true,
+                                    "type": "boolean",
+                                    "GUID": "9276f74a-4c24-4db2-a71f-c3c00ba86f4e",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "prerrequisitos",
+                                    "isActivated": true,
+                                    "type": "array",
+                                    "properties": [
+                                        {
+                                            "hackoladeMeta": {},
+                                            "isActivated": true,
+                                            "type": "string",
+                                            "GUID": "2a866479-220a-4eb9-b0a5-a19a191af10e",
+                                            "arrayItem": true,
+                                            "pattern": "^[A-Z]{3}[0-9]{3}$"
+                                        }
+                                    ],
+                                    "additionalItems": true,
+                                    "uniqueItems": true,
+                                    "GUID": "15c3caf2-d0cd-4ca1-b6a7-056b14c6d0f6",
+                                    "required": true
+                                }
+                            ],
+                            "additionalProperties": false,
+                            "GUID": "f4bdf22e-9ffa-4907-a85c-20ea17bb884b",
+                            "arrayItem": true
+                        }
+                    ],
+                    "additionalItems": true,
+                    "minItems": 1,
+                    "GUID": "6eaf2e3a-535b-4df2-9581-d30accee45e7",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "actividades_en_vivo",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "frecuencia",
+                            "isActivated": true,
+                            "type": "string",
+                            "enum": [
+                                "SEMANAL",
+                                "QUINCENAL"
+                            ],
+                            "GUID": "107bfcc7-74dc-42fc-ac59-fd0dc3981e53",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "asistencia_obligatoria",
+                            "isActivated": true,
+                            "type": "boolean",
+                            "GUID": "d6f6a331-70d9-469f-b28e-1837ec24af13",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "description": "Solo en secciones MIXTA",
+                    "GUID": "c542748a-c0ff-4d99-81b0-af2f26ac9e9c",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "observaciones",
+                    "isActivated": true,
+                    "type": "string",
+                    "maxLength": 300,
+                    "GUID": "beadce5a-b63f-4f28-a247-08534bfe8c6b",
+                    "required": false
+                }
+            ],
+            "definitions": {
+                "type": "definitions",
+                "GUID": "a0ead50c-116e-45e7-b755-2fbdd63a0a25",
+                "properties": []
+            },
+            "isActivated": true,
+            "additionalProperties": false,
+            "validationLevel": "Strict",
+            "validationAction": "Error",
+            "storageEngineName": "WiredTiger",
+            "collectionUsers": [],
+            "indexes": [],
+            "collation": {},
+            "sharding": {
+                "unique": true,
+                "collation": "null"
+            },
+            "GUID": "c0a33400-4e3d-49fa-9953-d962cdc60d16",
+            "code": "oferta_seccion.schema",
+            "$schema": "http://json-schema.org/draft-04/schema#",
+            "description": "Oferta de una sección en un periodo: curso, docentes y bloques embebidos",
+            "bucketId": "9bd51153-62db-44d5-9042-178b62c8d0d0"
+        },
+        {
+            "collectionName": "expediente_solicitud",
+            "type": "object",
+            "properties": [
+                {
+                    "code": "",
+                    "name": "_id",
+                    "isActivated": true,
+                    "type": "objectId",
+                    "GUID": "87c0fcd6-3cc7-460a-8bb6-ce5923ef5b49",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "id_solicitud_cambio",
+                    "isActivated": true,
+                    "type": "numeric",
+                    "minimum": 1,
+                    "description": "solicitud_cambio.id_solicitud_cambio en SQL Server",
+                    "GUID": "b5e6c589-a23c-4cc2-9965-e283de84d946",
+                    "required": true,
+                    "mode": "integer32",
+                    "childRelationships": [
+                        "b6f855a3-77c5-4a48-902e-195f16004af1"
+                    ]
+                },
+                {
+                    "code": "",
+                    "name": "periodo",
+                    "isActivated": true,
+                    "type": "string",
+                    "pattern": "^[0-9]{4}-[0-9]{2}$",
+                    "GUID": "24c8f5b5-f346-43e2-8220-a389fa733132",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "estudiante",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^E[0-9]{8}$",
+                            "GUID": "9e4b89d1-b867-40a8-85e7-cd00ce1cf30f",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "nombre_completo",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 3,
+                            "maxLength": 181,
+                            "GUID": "b141d713-fc16-4120-b4b5-e5fcc3c58fcd",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "f3beeddd-2536-43b8-96f3-0035583207c0",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "curso",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^[A-Z]{3}[0-9]{3}$",
+                            "GUID": "3eb12940-a9f8-46a0-9cb8-edca28566e77",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "nombre",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 3,
+                            "maxLength": 150,
+                            "GUID": "381015e9-e241-49cb-a467-24c04f325e7b",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "65f7c50f-06c8-407a-a6e9-177db00f4837",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "seccion_origen",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "id_seccion",
+                            "isActivated": true,
+                            "type": "numeric",
+                            "minimum": 1,
+                            "GUID": "e8770562-110c-4079-b288-d7455743572b",
+                            "required": true,
+                            "mode": "integer32"
+                        },
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^[A-Z][A-Z0-9][0-9]$",
+                            "GUID": "651bd6d4-12b4-4419-918a-18d370c23211",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "061b2d0b-4542-450d-9d5f-584fe0203e72",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "seccion_destino",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "id_seccion",
+                            "isActivated": true,
+                            "type": "numeric",
+                            "minimum": 1,
+                            "GUID": "8113fa16-452b-423e-ac9a-29100c56dbfc",
+                            "required": true,
+                            "mode": "integer32"
+                        },
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^[A-Z][A-Z0-9][0-9]$",
+                            "GUID": "11e8edd1-891f-4c22-b27f-23b1a29f31fb",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "6038cb6a-8993-413e-9057-cbf605c61962",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "motivo",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "categoria",
+                            "isActivated": true,
+                            "type": "string",
+                            "enum": [
+                                "TRABAJO",
+                                "TRASLADO",
+                                "SALUD",
+                                "FAMILIAR",
+                                "PREFERENCIA_HORARIO",
+                                "GRUPO_DE_ESTUDIO",
+                                "MODALIDAD",
+                                "OTRO"
+                            ],
+                            "GUID": "5908671a-5ce9-465c-82e8-8a825d2d5adf",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "detalle",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 5,
+                            "maxLength": 500,
+                            "GUID": "66892ec1-0c1c-4cd7-aae7-4c05ab8867e5",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "5fb1915e-4e84-4f1f-a77d-2342cbb7ff9b",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "estado_referencial",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "PENDIENTE",
+                        "APROBADA",
+                        "RECHAZADA",
+                        "CANCELADA"
+                    ],
+                    "description": "Copia del estado de SQL Server; la decisión se registra allá",
+                    "GUID": "f6d9b2e4-7f52-455c-8727-b0f77f39d5d2",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "registrada_en",
+                    "isActivated": true,
+                    "type": "date",
+                    "GUID": "3d5ded3d-a3bb-481e-8c5f-153ecabfd091",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "resuelta_en",
+                    "isActivated": true,
+                    "type": "date",
+                    "GUID": "346c865f-93c8-4a2c-b167-deb01f88ffc6",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "gestor_resolucion",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "pattern": "^G[0-9]{3}$",
+                            "GUID": "757dc7b7-ff30-451b-aced-63f1e7dc28b3",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "9c98525c-58f6-4cf1-84ec-b69d1c0b9e70",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "total_eventos",
+                    "isActivated": true,
+                    "type": "numeric",
+                    "minimum": 1,
+                    "GUID": "3170263f-c7a1-4f98-9f4c-7308bdaccd30",
+                    "required": true,
+                    "mode": "integer32"
+                },
+                {
+                    "code": "",
+                    "name": "eventos_recientes",
+                    "isActivated": true,
+                    "type": "array",
+                    "properties": [
+                        {
+                            "hackoladeMeta": {},
+                            "isActivated": true,
+                            "type": "document",
+                            "properties": [
+                                {
+                                    "code": "",
+                                    "name": "secuencia",
+                                    "isActivated": true,
+                                    "type": "numeric",
+                                    "minimum": 1,
+                                    "GUID": "b0ba4f33-fae1-45e6-a30f-a04c980d222b",
+                                    "required": true,
+                                    "mode": "integer32"
+                                },
+                                {
+                                    "code": "",
+                                    "name": "tipo",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "enum": [
+                                        "REGISTRO",
+                                        "NOTIFICACION",
+                                        "APORTE_ACADEMICO",
+                                        "RESOLUCION",
+                                        "CANCELACION"
+                                    ],
+                                    "GUID": "ed0aee93-995b-4cf2-802c-68e565ee4cf7",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "fecha",
+                                    "isActivated": true,
+                                    "type": "date",
+                                    "GUID": "1a51b688-4602-47fe-bdc8-9d892e7e6bbb",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "actor_rol",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "enum": [
+                                        "ESTUDIANTE",
+                                        "DOCENTE",
+                                        "GESTOR",
+                                        "SISTEMA"
+                                    ],
+                                    "GUID": "77329b62-1325-4dc2-9aff-a6a8ac7d7b6d",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "detalle",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "minLength": 5,
+                                    "maxLength": 600,
+                                    "GUID": "2ddd5313-57c0-4e06-8b61-1612e6f6da35",
+                                    "required": true
+                                }
+                            ],
+                            "additionalProperties": false,
+                            "GUID": "5ca30318-1588-4df0-836f-208d915b016c",
+                            "arrayItem": true
+                        }
+                    ],
+                    "additionalItems": true,
+                    "description": "Subconjunto: como máximo los tres eventos más recientes; el historial completo está en evento_solicitud",
+                    "minItems": 1,
+                    "maxItems": 3,
+                    "GUID": "fd79fd0f-ea56-4082-81f1-c9a60734c8cc",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "sincronizado_en",
+                    "isActivated": true,
+                    "type": "date",
+                    "GUID": "b9139537-965a-4198-8cdd-29806d041aeb",
+                    "required": true
+                }
+            ],
+            "definitions": {
+                "type": "definitions",
+                "GUID": "41085a75-6ad1-49cc-b7a1-ef8a727a3f7c",
+                "properties": []
+            },
+            "isActivated": true,
+            "additionalProperties": false,
+            "validationLevel": "Strict",
+            "validationAction": "Error",
+            "storageEngineName": "WiredTiger",
+            "sharding": {
+                "unique": true,
+                "collation": "null"
+            },
+            "GUID": "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+            "code": "expediente_solicitud.schema",
+            "$schema": "http://json-schema.org/draft-04/schema#",
+            "description": "Seguimiento de una solicitud de cambio: datos de contexto y los tres eventos más recientes",
+            "bucketId": "9bd51153-62db-44d5-9042-178b62c8d0d0"
+        },
+        {
+            "collectionName": "evento_solicitud",
+            "type": "object",
+            "properties": [
+                {
+                    "code": "",
+                    "name": "_id",
+                    "isActivated": true,
+                    "type": "objectId",
+                    "GUID": "94111aed-c8ee-4072-b2bf-cb9d584ece91",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "id_solicitud_cambio",
+                    "isActivated": true,
+                    "type": "numeric",
+                    "minimum": 1,
+                    "description": "Referencia a expediente_solicitud.id_solicitud_cambio",
+                    "GUID": "f73c5b4e-92df-4fc2-89ba-e8a41d61aa33",
+                    "required": true,
+                    "mode": "integer32",
+                    "relationshipType": "Foreign Key",
+                    "foreignCollection": "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+                    "foreignField": [
+                        "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+                        "b5e6c589-a23c-4cc2-9965-e283de84d946"
+                    ],
+                    "parentRelationship": "b6f855a3-77c5-4a48-902e-195f16004af1"
+                },
+                {
+                    "code": "",
+                    "name": "secuencia",
+                    "isActivated": true,
+                    "type": "numeric",
+                    "minimum": 1,
+                    "GUID": "3dacf1a4-84c0-4b21-8147-0504ee98ab42",
+                    "required": true,
+                    "mode": "integer32"
+                },
+                {
+                    "code": "",
+                    "name": "tipo",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "REGISTRO",
+                        "NOTIFICACION",
+                        "APORTE_ACADEMICO",
+                        "RESOLUCION",
+                        "CANCELACION"
+                    ],
+                    "GUID": "6d364e6e-7332-46fa-abec-8f35997adf32",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "fecha",
+                    "isActivated": true,
+                    "type": "date",
+                    "GUID": "77dabb2d-e0e1-47f1-b8b4-7248e4017e39",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "actor",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "rol",
+                            "isActivated": true,
+                            "type": "string",
+                            "enum": [
+                                "ESTUDIANTE",
+                                "DOCENTE",
+                                "GESTOR",
+                                "SISTEMA"
+                            ],
+                            "GUID": "ec278bfa-6ffa-41eb-b672-4866818cb076",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "codigo",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 4,
+                            "maxLength": 20,
+                            "GUID": "510e1a40-dc34-496c-96f0-b2ac9f76140b",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "GUID": "72c8dc6f-c906-4466-b279-598c3c641620",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "detalle",
+                    "isActivated": true,
+                    "type": "string",
+                    "minLength": 5,
+                    "maxLength": 600,
+                    "GUID": "0468e47f-5482-4672-9e2f-03d9d0dfcb9d",
+                    "required": true
+                },
+                {
+                    "code": "",
+                    "name": "canal",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "PORTAL",
+                        "CORREO"
+                    ],
+                    "GUID": "fe45b551-e019-4b25-a9f2-2c1381e0f3ab",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "adjuntos",
+                    "isActivated": true,
+                    "type": "array",
+                    "properties": [
+                        {
+                            "hackoladeMeta": {},
+                            "isActivated": true,
+                            "type": "document",
+                            "properties": [
+                                {
+                                    "code": "",
+                                    "name": "nombre",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "minLength": 3,
+                                    "maxLength": 120,
+                                    "GUID": "56ec04c6-377b-4bb9-8269-61c19fc1b30e",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "tipo",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "enum": [
+                                        "application/pdf",
+                                        "image/png",
+                                        "image/jpeg"
+                                    ],
+                                    "GUID": "8fbd3563-3b70-4db3-add4-6854fe207b66",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "tamano_kb",
+                                    "isActivated": true,
+                                    "type": "numeric",
+                                    "minimum": 1,
+                                    "maximum": 10240,
+                                    "GUID": "15cac4ce-64ed-40db-b0f9-7621beff6ec9",
+                                    "required": true,
+                                    "mode": "integer32"
+                                }
+                            ],
+                            "additionalProperties": false,
+                            "GUID": "0a255eee-321e-4a27-81e2-dc2eabf7312a",
+                            "arrayItem": true
+                        }
+                    ],
+                    "additionalItems": true,
+                    "minItems": 1,
+                    "maxItems": 5,
+                    "GUID": "09dd2fa5-867c-461d-b115-c7cbda0e47f1",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "aporte",
+                    "isActivated": true,
+                    "type": "document",
+                    "properties": [
+                        {
+                            "code": "",
+                            "name": "docente",
+                            "isActivated": true,
+                            "type": "document",
+                            "properties": [
+                                {
+                                    "code": "",
+                                    "name": "codigo",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "pattern": "^D[0-9]{4}$",
+                                    "GUID": "3ffba6b9-a8bc-4e75-8c19-ea03b1b78f6c",
+                                    "required": true
+                                },
+                                {
+                                    "code": "",
+                                    "name": "nombre_completo",
+                                    "isActivated": true,
+                                    "type": "string",
+                                    "minLength": 3,
+                                    "maxLength": 181,
+                                    "GUID": "a6d77ac3-84ee-42c1-8567-11fa3a1661f5",
+                                    "required": true
+                                }
+                            ],
+                            "additionalProperties": false,
+                            "GUID": "71411ab3-c285-4836-94a4-17f93850df33",
+                            "required": true
+                        },
+                        {
+                            "code": "",
+                            "name": "observacion",
+                            "isActivated": true,
+                            "type": "string",
+                            "minLength": 5,
+                            "maxLength": 600,
+                            "GUID": "b3cc071f-8019-47c7-abdc-732cb93a1885",
+                            "required": true
+                        }
+                    ],
+                    "additionalProperties": false,
+                    "description": "Solo en eventos APORTE_ACADEMICO: información del docente, que no decide la solicitud",
+                    "GUID": "0ac7b0f5-3d3a-450b-a979-35d9be5bd293",
+                    "required": false
+                },
+                {
+                    "code": "",
+                    "name": "resultado",
+                    "isActivated": true,
+                    "type": "string",
+                    "enum": [
+                        "APROBADA",
+                        "RECHAZADA"
+                    ],
+                    "GUID": "066d1c0f-d27f-4e54-bda8-c1f851287b4f",
+                    "required": false
+                }
+            ],
+            "definitions": {
+                "type": "definitions",
+                "GUID": "5823ef34-b82c-43ca-a168-88939ef0fd7a",
+                "properties": []
+            },
+            "isActivated": true,
+            "additionalProperties": false,
+            "validationLevel": "Strict",
+            "validationAction": "Error",
+            "storageEngineName": "WiredTiger",
+            "sharding": {
+                "unique": true,
+                "collation": "null"
+            },
+            "GUID": "8d48d91f-e79d-4688-a702-fc0a2de90242",
+            "code": "evento_solicitud.schema",
+            "$schema": "http://json-schema.org/draft-04/schema#",
+            "description": "Un evento del seguimiento de una solicitud. Los campos opcionales dependen del tipo de evento",
+            "bucketId": "9bd51153-62db-44d5-9042-178b62c8d0d0"
+        }
+    ],
+    "buckets": [
+        {
+            "name": "matricula_clara_tb2",
+            "type": "bucket",
+            "collectionIds": [
+                "c0a33400-4e3d-49fa-9953-d962cdc60d16",
+                "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+                "8d48d91f-e79d-4688-a702-fc0a2de90242"
+            ],
+            "backgroundColor": {
+                "r": 129,
+                "g": 212,
+                "b": 250,
+                "a": 1
+            },
+            "show": true,
+            "isActivated": true,
+            "GUID": "9bd51153-62db-44d5-9042-178b62c8d0d0"
+        }
+    ],
+    "views": [],
+    "relationships": [
+        {
+            "name": "fk_expediente_solicitud_to_evento_solicitud",
+            "relationshipType": "Foreign Key",
+            "parentField": [
+                [
+                    "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+                    "b5e6c589-a23c-4cc2-9965-e283de84d946"
+                ]
+            ],
+            "parentCardinality": "1",
+            "childField": [
+                [
+                    "8d48d91f-e79d-4688-a702-fc0a2de90242",
+                    "f73c5b4e-92df-4fc2-89ba-e8a41d61aa33"
+                ]
+            ],
+            "isActivated": true,
+            "childCardinality": "0..n",
+            "GUID": "b6f855a3-77c5-4a48-902e-195f16004af1",
+            "parentCollection": "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+            "childCollection": "8d48d91f-e79d-4688-a702-fc0a2de90242"
+        }
+    ],
+    "users": [],
+    "diagramViews": [],
+    "idToNameHashTable": {
+        "9bd51153-62db-44d5-9042-178b62c8d0d0": "matricula_clara_tb2",
+        "49b94e36-aba7-499a-93dc-38da9a0f8f25": "_id",
+        "f5fe634d-a6c6-459f-8324-1b0d2c42b58e": "id_seccion",
+        "ae13f83c-1af2-46af-a0d7-28b65bd13431": "periodo",
+        "e97a3d20-03f6-4c63-a612-97a26f2bd8bf": "curso",
+        "1c0fc7d1-7af3-410e-ada0-07ebc353d477": "codigo",
+        "52d351f4-9e84-4002-84e6-74f0383d9bda": "nombre",
+        "d7b24774-b39f-4447-b675-62d54a3d43e8": "creditos",
+        "2c9ab3b4-602b-49d6-b5e2-92cd08c51b00": "codigo_seccion",
+        "04f7335c-6ec2-4773-a4e4-edcb9aff6183": "tipo_dictado",
+        "55525847-e0b4-456d-9d5b-4ed15cba958e": "estado",
+        "7009e4dd-f260-4e1d-b319-6d1d957b65d0": "capacidad",
+        "a73aa53e-cd3a-49e9-9245-b3fef04605b7": "vacantes_referenciales",
+        "621ad38a-7e57-4782-8127-ccfb7b047368": "valor",
+        "9fdeb892-5958-470d-8153-a2ffadba08fb": "actualizado_en",
+        "bb7b0514-b988-4cf5-83e5-00dd62ddb07d": "docentes",
+        "94f0a100-8927-46d3-8feb-02895dd29b70": "codigo",
+        "71cd2114-0f8f-4e01-bbed-142d71725d15": "nombre_completo",
+        "5003bd7c-a77d-4217-850a-336aede5c02b": "bloques",
+        "6d4c477f-0fd4-49e1-88ac-627518a7e52d": "dia_semana",
+        "676e31da-808d-44ec-a286-2c110e3fc8bf": "dia",
+        "ea710009-b44b-4a21-8c17-b2f65bc319da": "hora_inicio",
+        "a0563dc5-08f2-4847-afcc-04f39ac262ad": "hora_fin",
+        "c24d5138-86ed-4f3d-8d5e-f5f644dcfdcc": "turno",
+        "d606c7fa-f362-4bff-bbc8-3d0496ac9277": "gestor_responsable",
+        "12f725f2-bbd1-4ecc-8de1-f2cc2b63a31c": "codigo",
+        "e95b6eaf-55de-4757-8694-23348a4463a0": "nombre_completo",
+        "6eaf2e3a-535b-4df2-9581-d30accee45e7": "planes",
+        "9d67fbc7-044e-4cda-a481-975eaf81b752": "plan",
+        "500ad1d6-d817-48f7-ac83-ad2c79b9cab5": "ciclo_sugerido",
+        "9276f74a-4c24-4db2-a71f-c3c00ba86f4e": "es_obligatorio",
+        "15c3caf2-d0cd-4ca1-b6a7-056b14c6d0f6": "prerrequisitos",
+        "c542748a-c0ff-4d99-81b0-af2f26ac9e9c": "actividades_en_vivo",
+        "107bfcc7-74dc-42fc-ac59-fd0dc3981e53": "frecuencia",
+        "d6f6a331-70d9-469f-b28e-1837ec24af13": "asistencia_obligatoria",
+        "beadce5a-b63f-4f28-a247-08534bfe8c6b": "observaciones",
+        "c0a33400-4e3d-49fa-9953-d962cdc60d16": "oferta_seccion",
+        "87c0fcd6-3cc7-460a-8bb6-ce5923ef5b49": "_id",
+        "b5e6c589-a23c-4cc2-9965-e283de84d946": "id_solicitud_cambio",
+        "24c8f5b5-f346-43e2-8220-a389fa733132": "periodo",
+        "f3beeddd-2536-43b8-96f3-0035583207c0": "estudiante",
+        "9e4b89d1-b867-40a8-85e7-cd00ce1cf30f": "codigo",
+        "b141d713-fc16-4120-b4b5-e5fcc3c58fcd": "nombre_completo",
+        "65f7c50f-06c8-407a-a6e9-177db00f4837": "curso",
+        "3eb12940-a9f8-46a0-9cb8-edca28566e77": "codigo",
+        "381015e9-e241-49cb-a467-24c04f325e7b": "nombre",
+        "061b2d0b-4542-450d-9d5f-584fe0203e72": "seccion_origen",
+        "e8770562-110c-4079-b288-d7455743572b": "id_seccion",
+        "651bd6d4-12b4-4419-918a-18d370c23211": "codigo",
+        "6038cb6a-8993-413e-9057-cbf605c61962": "seccion_destino",
+        "8113fa16-452b-423e-ac9a-29100c56dbfc": "id_seccion",
+        "11e8edd1-891f-4c22-b27f-23b1a29f31fb": "codigo",
+        "5fb1915e-4e84-4f1f-a77d-2342cbb7ff9b": "motivo",
+        "5908671a-5ce9-465c-82e8-8a825d2d5adf": "categoria",
+        "66892ec1-0c1c-4cd7-aae7-4c05ab8867e5": "detalle",
+        "f6d9b2e4-7f52-455c-8727-b0f77f39d5d2": "estado_referencial",
+        "3d5ded3d-a3bb-481e-8c5f-153ecabfd091": "registrada_en",
+        "346c865f-93c8-4a2c-b167-deb01f88ffc6": "resuelta_en",
+        "9c98525c-58f6-4cf1-84ec-b69d1c0b9e70": "gestor_resolucion",
+        "757dc7b7-ff30-451b-aced-63f1e7dc28b3": "codigo",
+        "3170263f-c7a1-4f98-9f4c-7308bdaccd30": "total_eventos",
+        "fd79fd0f-ea56-4082-81f1-c9a60734c8cc": "eventos_recientes",
+        "b0ba4f33-fae1-45e6-a30f-a04c980d222b": "secuencia",
+        "ed0aee93-995b-4cf2-802c-68e565ee4cf7": "tipo",
+        "1a51b688-4602-47fe-bdc8-9d892e7e6bbb": "fecha",
+        "77329b62-1325-4dc2-9aff-a6a8ac7d7b6d": "actor_rol",
+        "2ddd5313-57c0-4e06-8b61-1612e6f6da35": "detalle",
+        "b9139537-965a-4198-8cdd-29806d041aeb": "sincronizado_en",
+        "2111a981-1f94-4418-9fbb-7f66cc38ad3f": "expediente_solicitud",
+        "94111aed-c8ee-4072-b2bf-cb9d584ece91": "_id",
+        "f73c5b4e-92df-4fc2-89ba-e8a41d61aa33": "id_solicitud_cambio",
+        "3dacf1a4-84c0-4b21-8147-0504ee98ab42": "secuencia",
+        "6d364e6e-7332-46fa-abec-8f35997adf32": "tipo",
+        "77dabb2d-e0e1-47f1-b8b4-7248e4017e39": "fecha",
+        "72c8dc6f-c906-4466-b279-598c3c641620": "actor",
+        "ec278bfa-6ffa-41eb-b672-4866818cb076": "rol",
+        "510e1a40-dc34-496c-96f0-b2ac9f76140b": "codigo",
+        "0468e47f-5482-4672-9e2f-03d9d0dfcb9d": "detalle",
+        "fe45b551-e019-4b25-a9f2-2c1381e0f3ab": "canal",
+        "09dd2fa5-867c-461d-b115-c7cbda0e47f1": "adjuntos",
+        "56ec04c6-377b-4bb9-8269-61c19fc1b30e": "nombre",
+        "8fbd3563-3b70-4db3-add4-6854fe207b66": "tipo",
+        "15cac4ce-64ed-40db-b0f9-7621beff6ec9": "tamano_kb",
+        "0ac7b0f5-3d3a-450b-a979-35d9be5bd293": "aporte",
+        "71411ab3-c285-4836-94a4-17f93850df33": "docente",
+        "3ffba6b9-a8bc-4e75-8c19-ea03b1b78f6c": "codigo",
+        "a6d77ac3-84ee-42c1-8567-11fa3a1661f5": "nombre_completo",
+        "b3cc071f-8019-47c7-abdc-732cb93a1885": "observacion",
+        "066d1c0f-d27f-4e54-bda8-c1f851287b4f": "resultado",
+        "8d48d91f-e79d-4688-a702-fc0a2de90242": "evento_solicitud"
+    },
+    "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "13f8a9ac-6885-463b-8216-964fd0aa8c28"
+    },
+    "polyglotDefinitions": {
+        "type": "polyglotDefinitions",
+        "properties": [],
+        "GUID": "3edfc6e8-5251-47da-9eac-e1f1cf7d09a6"
+    },
+    "externalDefinitions": {
+        "type": "externalDefinitions",
+        "properties": [],
+        "GUID": "66ebd281-aef4-4371-be26-61f0c142f88b"
+    },
+    "sources": [],
+    "decorativeSymbols": [],
+    "businessGlossaries": [],
+    "businessGlossaryTerms": [],
+    "dbVersion": "v8.x",
+    "dbVendor": "MongoDB",
+    "appTarget": "MONGODB",
+    "creationTS": "2026-11-27T04:33:58.525Z",
+    "GUID": "e95c3fb0-a231-47ba-aab0-364121ac41e4",
+    "hackoladeMeta": {
+        "validationErrors": {}
+    },
+    "isLineageEnabled": false,
+    "lastModifTS": "2026-11-27T04:34:00.598Z",
+    "persistenceSchemaVersion": "9",
+    "isCreatedByPlugin": true,
+    "pluginInformation": {
+        "pluginEngineVersion": "1.0.0"
+    },
+    "applicationInformation": {
+        "version": "9.0.1"
+    },
+    "settings": {
+        "centralPane": {
+            "dbLevel": {
+                "erd": [
+                    {
+                        "GUID": "c0a33400-4e3d-49fa-9953-d962cdc60d16",
+                        "x": 1064,
+                        "y": 1064,
+                        "width": 328,
+                        "height": 738,
+                        "color": {}
+                    },
+                    {
+                        "GUID": "2111a981-1f94-4418-9fbb-7f66cc38ad3f",
+                        "x": 1542,
+                        "y": 1064,
+                        "width": 308,
+                        "height": 612,
+                        "color": {}
+                    },
+                    {
+                        "GUID": "8d48d91f-e79d-4688-a702-fc0a2de90242",
+                        "x": 2000,
+                        "y": 1064,
+                        "width": 328,
+                        "height": 414,
+                        "color": {}
+                    }
+                ],
+                "erdDefinitions": {
+                    "erd": [],
+                    "rootPath": [],
+                    "entities": [],
+                    "decorativeSymbols": []
+                },
+                "buckets": [
+                    {
+                        "x": 1000,
+                        "y": 1000,
+                        "GUID": "9bd51153-62db-44d5-9042-178b62c8d0d0"
+                    }
+                ],
+                "collapsedNodes": [],
+                "activeRelationship": "",
+                "activeRelationshipFields": {
+                    "childField": [],
+                    "parentField": []
+                },
+                "selectedCollections": [],
+                "displayColorPicker": false,
+                "graphView": {
+                    "erd": [],
+                    "buckets": [],
+                    "decorativeSymbols": [],
+                    "forceLayout": true,
+                    "defaultLinkLength": 300
+                },
+                "diagramViews": [],
+                "decorativeSymbols": [],
+                "nestedCollectionsLayout": "horizontal",
+                "options": [],
+                "relationshipUpdateDisabled": false
+            },
+            "collectionLevel": {},
+            "changed": false
+        },
+        "dtDiagram": {
+            "collapsedNodes": [],
+            "shouldDistributeCollections": false
+        }
+    }
+}

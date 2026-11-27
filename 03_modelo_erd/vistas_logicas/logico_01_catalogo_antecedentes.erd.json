@@ -1,0 +1,1315 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": 0,
+    "scrollLeft": 0,
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 0.85,
+    "show": 4,
+    "database": 2,
+    "databaseName": "Logico_01_catalogo_antecedentes",
+    "canvasType": "ERD",
+    "language": 16,
+    "tableNameCase": 8,
+    "columnNameCase": 8,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": 300,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+      "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+      "d2a92417-200a-5b44-b3fd-df689edd6e83",
+      "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+      "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+      "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+      "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226"
+    ],
+    "relationshipIds": [
+      "9072908d-75ab-52c6-8e6e-fef88d493e5f",
+      "e3a058db-dffe-5659-a655-33ce980eab6e",
+      "412a16a2-37c5-5b97-9fb0-58ed4fd47458",
+      "f568c868-4265-5822-bdfb-602ae47e07e6",
+      "f4c0bcf1-e5cb-5377-853c-0cde64b9664c",
+      "a1f57fe8-7d2a-50bc-afec-fbb4c6a8eef4",
+      "99d2606a-abca-5d85-8226-aad28bb6bb10"
+    ],
+    "indexIds": [
+      "e0efe581-fbf7-50ff-a1aa-f7963f5b68fc",
+      "644f5bdf-5e34-5524-8abb-c97f59060404",
+      "db927f25-c48c-5972-b90a-e608a683939c",
+      "e4bc92cf-b10c-5d32-97da-a20af805d05a",
+      "900911eb-9919-5ea3-b496-0318086cfc78",
+      "e1e8b14a-8ada-5aa7-b05d-b84e4484adbb",
+      "e3039a1a-c243-5116-bb01-bc304a70366e",
+      "7597fccb-0cfa-54fa-8a72-47410f43097c"
+    ],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "38bcd627-7e1c-52ae-8468-f190cc6befb0": {
+        "id": "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+        "name": "carrera",
+        "comment": "",
+        "columnIds": [
+          "0764ef34-67b7-52f7-971f-e5ad5c50fb68",
+          "d4c9e396-48c5-52e8-bb75-0f5fddd42d8b",
+          "cc1d0228-d02e-5325-b788-d3139d575177"
+        ],
+        "seqColumnIds": [
+          "0764ef34-67b7-52f7-971f-e5ad5c50fb68",
+          "d4c9e396-48c5-52e8-bb75-0f5fddd42d8b",
+          "cc1d0228-d02e-5325-b788-d3139d575177"
+        ],
+        "ui": {
+          "x": 40,
+          "y": 55,
+          "zIndex": 1,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b": {
+        "id": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+        "name": "plan_estudio",
+        "comment": "",
+        "columnIds": [
+          "3160d92b-584e-56bf-99c7-f8152dc75980",
+          "aea1d982-9646-5908-899c-1b2b90c78e43",
+          "9a02c211-965a-5c94-bb53-913232f6a36b",
+          "b42dc93e-0a9c-5507-82d5-73490356f531"
+        ],
+        "seqColumnIds": [
+          "3160d92b-584e-56bf-99c7-f8152dc75980",
+          "aea1d982-9646-5908-899c-1b2b90c78e43",
+          "9a02c211-965a-5c94-bb53-913232f6a36b",
+          "b42dc93e-0a9c-5507-82d5-73490356f531"
+        ],
+        "ui": {
+          "x": 305,
+          "y": 55,
+          "zIndex": 2,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "d2a92417-200a-5b44-b3fd-df689edd6e83": {
+        "id": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "name": "curso_plan",
+        "comment": "",
+        "columnIds": [
+          "87e0d788-463a-51f3-836f-0cc5cad0e3ec",
+          "1e0ce814-e4d2-5a16-812c-2551612078d4",
+          "bcfb0946-b7de-592a-8a17-4605abe077a2",
+          "bd838271-f695-5f89-a170-9d062bb3d6f5",
+          "540d2e5f-91a2-58fa-b426-3f3b5f08b584"
+        ],
+        "seqColumnIds": [
+          "87e0d788-463a-51f3-836f-0cc5cad0e3ec",
+          "1e0ce814-e4d2-5a16-812c-2551612078d4",
+          "bcfb0946-b7de-592a-8a17-4605abe077a2",
+          "bd838271-f695-5f89-a170-9d062bb3d6f5",
+          "540d2e5f-91a2-58fa-b426-3f3b5f08b584"
+        ],
+        "ui": {
+          "x": 580,
+          "y": 55,
+          "zIndex": 3,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1": {
+        "id": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+        "name": "prerrequisito",
+        "comment": "",
+        "columnIds": [
+          "610b907e-d3ff-53b8-9e26-23aa63fa9454",
+          "3d1045b5-048a-5f46-868f-c34fa4a532b3",
+          "72e26685-5428-514c-b8ca-42954b06d0ce"
+        ],
+        "seqColumnIds": [
+          "610b907e-d3ff-53b8-9e26-23aa63fa9454",
+          "3d1045b5-048a-5f46-868f-c34fa4a532b3",
+          "72e26685-5428-514c-b8ca-42954b06d0ce"
+        ],
+        "ui": {
+          "x": 890,
+          "y": 55,
+          "zIndex": 4,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "c6b8606b-0f21-5590-9d0a-57a7e7611cfd": {
+        "id": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+        "name": "curso",
+        "comment": "",
+        "columnIds": [
+          "b00b72f8-4b88-5a68-a28d-e2aabf1669d1",
+          "6a0ccd4c-6ac4-5256-9be6-446a9b7e8b74",
+          "24dda020-4bb1-5c2a-900c-9f43e84f6ca9",
+          "92e493b4-b339-5be8-8e51-85f48b9b01ce"
+        ],
+        "seqColumnIds": [
+          "b00b72f8-4b88-5a68-a28d-e2aabf1669d1",
+          "6a0ccd4c-6ac4-5256-9be6-446a9b7e8b74",
+          "24dda020-4bb1-5c2a-900c-9f43e84f6ca9",
+          "92e493b4-b339-5be8-8e51-85f48b9b01ce"
+        ],
+        "ui": {
+          "x": 665,
+          "y": 390,
+          "zIndex": 5,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "5ea7de1f-4079-5bc8-9fef-8063bff225a3": {
+        "id": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "name": "estudiante",
+        "comment": "",
+        "columnIds": [
+          "efdc988a-d025-5152-9993-950d41162156",
+          "283fef53-8daa-5b6d-b316-2903dfbdcb27",
+          "14b23c5f-28bb-50ca-a57b-77d50b05ea52",
+          "05b9e4c2-68b1-5dc1-a756-5a5597c4005c",
+          "a858f6d6-f078-507a-8b77-775408cfa527"
+        ],
+        "seqColumnIds": [
+          "efdc988a-d025-5152-9993-950d41162156",
+          "283fef53-8daa-5b6d-b316-2903dfbdcb27",
+          "14b23c5f-28bb-50ca-a57b-77d50b05ea52",
+          "05b9e4c2-68b1-5dc1-a756-5a5597c4005c",
+          "a858f6d6-f078-507a-8b77-775408cfa527"
+        ],
+        "ui": {
+          "x": 40,
+          "y": 390,
+          "zIndex": 9,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226": {
+        "id": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "name": "antecedente_academico",
+        "comment": "",
+        "columnIds": [
+          "9d304822-98e5-5720-8751-641afe5c0512",
+          "ed6991f8-41d1-52d8-98e9-07a880ad2331",
+          "b9bc58b2-704b-5b80-a6f7-71bfeb979338",
+          "bd03bbcb-6cae-53c2-a3a0-6040c4fb2e7d",
+          "3f827c94-3448-5bfa-b499-591e89721e5c"
+        ],
+        "seqColumnIds": [
+          "9d304822-98e5-5720-8751-641afe5c0512",
+          "ed6991f8-41d1-52d8-98e9-07a880ad2331",
+          "b9bc58b2-704b-5b80-a6f7-71bfeb979338",
+          "bd03bbcb-6cae-53c2-a3a0-6040c4fb2e7d",
+          "3f827c94-3448-5bfa-b499-591e89721e5c"
+        ],
+        "ui": {
+          "x": 355,
+          "y": 390,
+          "zIndex": 10,
+          "widthName": 200,
+          "widthComment": 300,
+          "color": "#e5edf5"
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "0764ef34-67b7-52f7-971f-e5ad5c50fb68": {
+        "id": "0764ef34-67b7-52f7-971f-e5ad5c50fb68",
+        "tableId": "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+        "name": "id_carrera",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "d4c9e396-48c5-52e8-bb75-0f5fddd42d8b": {
+        "id": "d4c9e396-48c5-52e8-bb75-0f5fddd42d8b",
+        "tableId": "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+        "name": "codigo",
+        "comment": "",
+        "dataType": "varchar(15)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "cc1d0228-d02e-5325-b788-d3139d575177": {
+        "id": "cc1d0228-d02e-5325-b788-d3139d575177",
+        "tableId": "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+        "name": "nombre",
+        "comment": "",
+        "dataType": "nvarchar(120)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "3160d92b-584e-56bf-99c7-f8152dc75980": {
+        "id": "3160d92b-584e-56bf-99c7-f8152dc75980",
+        "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+        "name": "id_plan_estudio",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "aea1d982-9646-5908-899c-1b2b90c78e43": {
+        "id": "aea1d982-9646-5908-899c-1b2b90c78e43",
+        "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+        "name": "id_carrera",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "9a02c211-965a-5c94-bb53-913232f6a36b": {
+        "id": "9a02c211-965a-5c94-bb53-913232f6a36b",
+        "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+        "name": "version",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "b42dc93e-0a9c-5507-82d5-73490356f531": {
+        "id": "b42dc93e-0a9c-5507-82d5-73490356f531",
+        "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+        "name": "fecha_vigencia",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "87e0d788-463a-51f3-836f-0cc5cad0e3ec": {
+        "id": "87e0d788-463a-51f3-836f-0cc5cad0e3ec",
+        "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "name": "id_curso_plan",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "1e0ce814-e4d2-5a16-812c-2551612078d4": {
+        "id": "1e0ce814-e4d2-5a16-812c-2551612078d4",
+        "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "name": "id_plan_estudio",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "bcfb0946-b7de-592a-8a17-4605abe077a2": {
+        "id": "bcfb0946-b7de-592a-8a17-4605abe077a2",
+        "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "name": "id_curso",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "bd838271-f695-5f89-a170-9d062bb3d6f5": {
+        "id": "bd838271-f695-5f89-a170-9d062bb3d6f5",
+        "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "name": "ciclo_sugerido",
+        "comment": "",
+        "dataType": "tinyint",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "540d2e5f-91a2-58fa-b426-3f3b5f08b584": {
+        "id": "540d2e5f-91a2-58fa-b426-3f3b5f08b584",
+        "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "name": "es_obligatorio",
+        "comment": "",
+        "dataType": "bit",
+        "default": "1",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "610b907e-d3ff-53b8-9e26-23aa63fa9454": {
+        "id": "610b907e-d3ff-53b8-9e26-23aa63fa9454",
+        "tableId": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+        "name": "id_prerrequisito",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "3d1045b5-048a-5f46-868f-c34fa4a532b3": {
+        "id": "3d1045b5-048a-5f46-868f-c34fa4a532b3",
+        "tableId": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+        "name": "id_curso_plan_objetivo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 176,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "72e26685-5428-514c-b8ca-42954b06d0ce": {
+        "id": "72e26685-5428-514c-b8ca-42954b06d0ce",
+        "tableId": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+        "name": "id_curso_plan_requerido",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 184,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "b00b72f8-4b88-5a68-a28d-e2aabf1669d1": {
+        "id": "b00b72f8-4b88-5a68-a28d-e2aabf1669d1",
+        "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+        "name": "id_curso",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "6a0ccd4c-6ac4-5256-9be6-446a9b7e8b74": {
+        "id": "6a0ccd4c-6ac4-5256-9be6-446a9b7e8b74",
+        "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+        "name": "codigo",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "24dda020-4bb1-5c2a-900c-9f43e84f6ca9": {
+        "id": "24dda020-4bb1-5c2a-900c-9f43e84f6ca9",
+        "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+        "name": "nombre",
+        "comment": "",
+        "dataType": "nvarchar(150)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "92e493b4-b339-5be8-8e51-85f48b9b01ce": {
+        "id": "92e493b4-b339-5be8-8e51-85f48b9b01ce",
+        "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+        "name": "creditos",
+        "comment": "",
+        "dataType": "decimal(4,1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "efdc988a-d025-5152-9993-950d41162156": {
+        "id": "efdc988a-d025-5152-9993-950d41162156",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "name": "id_estudiante",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "283fef53-8daa-5b6d-b316-2903dfbdcb27": {
+        "id": "283fef53-8daa-5b6d-b316-2903dfbdcb27",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "name": "codigo",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "14b23c5f-28bb-50ca-a57b-77d50b05ea52": {
+        "id": "14b23c5f-28bb-50ca-a57b-77d50b05ea52",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "name": "nombres",
+        "comment": "",
+        "dataType": "nvarchar(80)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "05b9e4c2-68b1-5dc1-a756-5a5597c4005c": {
+        "id": "05b9e4c2-68b1-5dc1-a756-5a5597c4005c",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "name": "apellidos",
+        "comment": "",
+        "dataType": "nvarchar(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "a858f6d6-f078-507a-8b77-775408cfa527": {
+        "id": "a858f6d6-f078-507a-8b77-775408cfa527",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "name": "correo",
+        "comment": "",
+        "dataType": "nvarchar(254)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "9d304822-98e5-5720-8751-641afe5c0512": {
+        "id": "9d304822-98e5-5720-8751-641afe5c0512",
+        "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "name": "id_antecedente_academico",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 192,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "ed6991f8-41d1-52d8-98e9-07a880ad2331": {
+        "id": "ed6991f8-41d1-52d8-98e9-07a880ad2331",
+        "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "name": "id_estudiante",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "b9bc58b2-704b-5b80-a6f7-71bfeb979338": {
+        "id": "b9bc58b2-704b-5b80-a6f7-71bfeb979338",
+        "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "name": "id_curso",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "bd03bbcb-6cae-53c2-a3a0-6040c4fb2e7d": {
+        "id": "bd03bbcb-6cae-53c2-a3a0-6040c4fb2e7d",
+        "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "name": "fecha_aprobacion",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 140,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "3f827c94-3448-5bfa-b499-591e89721e5c": {
+        "id": "3f827c94-3448-5bfa-b499-591e89721e5c",
+        "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "name": "referencia_validacion",
+        "comment": "",
+        "dataType": "nvarchar(150)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 168,
+          "widthComment": 300,
+          "widthDataType": 130,
+          "widthDefault": 130
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      }
+    },
+    "relationshipEntities": {
+      "9072908d-75ab-52c6-8e6e-fef88d493e5f": {
+        "id": "9072908d-75ab-52c6-8e6e-fef88d493e5f",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+          "columnIds": [
+            "0764ef34-67b7-52f7-971f-e5ad5c50fb68"
+          ],
+          "x": 240,
+          "y": 105,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+          "columnIds": [
+            "aea1d982-9646-5908-899c-1b2b90c78e43"
+          ],
+          "x": 305,
+          "y": 105,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "e3a058db-dffe-5659-a655-33ce980eab6e": {
+        "id": "e3a058db-dffe-5659-a655-33ce980eab6e",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+          "columnIds": [
+            "3160d92b-584e-56bf-99c7-f8152dc75980"
+          ],
+          "x": 505,
+          "y": 105,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+          "columnIds": [
+            "1e0ce814-e4d2-5a16-812c-2551612078d4"
+          ],
+          "x": 580,
+          "y": 105,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "412a16a2-37c5-5b97-9fb0-58ed4fd47458": {
+        "id": "412a16a2-37c5-5b97-9fb0-58ed4fd47458",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+          "columnIds": [
+            "b00b72f8-4b88-5a68-a28d-e2aabf1669d1"
+          ],
+          "x": 865,
+          "y": 440,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+          "columnIds": [
+            "bcfb0946-b7de-592a-8a17-4605abe077a2"
+          ],
+          "x": 580,
+          "y": 105,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "f568c868-4265-5822-bdfb-602ae47e07e6": {
+        "id": "f568c868-4265-5822-bdfb-602ae47e07e6",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+          "columnIds": [
+            "87e0d788-463a-51f3-836f-0cc5cad0e3ec"
+          ],
+          "x": 780,
+          "y": 105,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+          "columnIds": [
+            "3d1045b5-048a-5f46-868f-c34fa4a532b3"
+          ],
+          "x": 890,
+          "y": 105,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "f4c0bcf1-e5cb-5377-853c-0cde64b9664c": {
+        "id": "f4c0bcf1-e5cb-5377-853c-0cde64b9664c",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+          "columnIds": [
+            "87e0d788-463a-51f3-836f-0cc5cad0e3ec"
+          ],
+          "x": 780,
+          "y": 105,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+          "columnIds": [
+            "72e26685-5428-514c-b8ca-42954b06d0ce"
+          ],
+          "x": 890,
+          "y": 105,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "a1f57fe8-7d2a-50bc-afec-fbb4c6a8eef4": {
+        "id": "a1f57fe8-7d2a-50bc-afec-fbb4c6a8eef4",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+          "columnIds": [
+            "efdc988a-d025-5152-9993-950d41162156"
+          ],
+          "x": 240,
+          "y": 440,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+          "columnIds": [
+            "ed6991f8-41d1-52d8-98e9-07a880ad2331"
+          ],
+          "x": 355,
+          "y": 440,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "99d2606a-abca-5d85-8226-aad28bb6bb10": {
+        "id": "99d2606a-abca-5d85-8226-aad28bb6bb10",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+          "columnIds": [
+            "b00b72f8-4b88-5a68-a28d-e2aabf1669d1"
+          ],
+          "x": 865,
+          "y": 440,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+          "columnIds": [
+            "b9bc58b2-704b-5b80-a6f7-71bfeb979338"
+          ],
+          "x": 355,
+          "y": 440,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      }
+    },
+    "indexEntities": {
+      "e0efe581-fbf7-50ff-a1aa-f7963f5b68fc": {
+        "id": "e0efe581-fbf7-50ff-a1aa-f7963f5b68fc",
+        "name": "uq_carrera_1",
+        "tableId": "38bcd627-7e1c-52ae-8468-f190cc6befb0",
+        "indexColumnIds": [
+          "c23c6585-d450-5478-a010-58373f98b8c6"
+        ],
+        "seqIndexColumnIds": [
+          "c23c6585-d450-5478-a010-58373f98b8c6"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "644f5bdf-5e34-5524-8abb-c97f59060404": {
+        "id": "644f5bdf-5e34-5524-8abb-c97f59060404",
+        "name": "uq_plan_estudio_1",
+        "tableId": "a88ab3f1-74c1-5b42-8afc-6b6f4beb755b",
+        "indexColumnIds": [
+          "275f82de-90e6-53b6-8a25-c6941d28a9da",
+          "6a62f880-8bee-5bbe-95e5-72a4d6aee549"
+        ],
+        "seqIndexColumnIds": [
+          "275f82de-90e6-53b6-8a25-c6941d28a9da",
+          "6a62f880-8bee-5bbe-95e5-72a4d6aee549"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "db927f25-c48c-5972-b90a-e608a683939c": {
+        "id": "db927f25-c48c-5972-b90a-e608a683939c",
+        "name": "uq_curso_plan_1",
+        "tableId": "d2a92417-200a-5b44-b3fd-df689edd6e83",
+        "indexColumnIds": [
+          "ef1d1067-ffd5-51ec-9587-415a0d97110f",
+          "367e2a7e-713a-543e-8fe4-c12867ec8d8b"
+        ],
+        "seqIndexColumnIds": [
+          "ef1d1067-ffd5-51ec-9587-415a0d97110f",
+          "367e2a7e-713a-543e-8fe4-c12867ec8d8b"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "e4bc92cf-b10c-5d32-97da-a20af805d05a": {
+        "id": "e4bc92cf-b10c-5d32-97da-a20af805d05a",
+        "name": "uq_prerrequisito_1",
+        "tableId": "10cdee05-bce7-52cd-8ab2-70a01b8fc0c1",
+        "indexColumnIds": [
+          "869e39be-8002-564a-af52-73d135640b75",
+          "d87772ac-32a0-58e7-9aea-42f72ec75b08"
+        ],
+        "seqIndexColumnIds": [
+          "869e39be-8002-564a-af52-73d135640b75",
+          "d87772ac-32a0-58e7-9aea-42f72ec75b08"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "900911eb-9919-5ea3-b496-0318086cfc78": {
+        "id": "900911eb-9919-5ea3-b496-0318086cfc78",
+        "name": "uq_curso_1",
+        "tableId": "c6b8606b-0f21-5590-9d0a-57a7e7611cfd",
+        "indexColumnIds": [
+          "a592a3f5-a021-531c-990a-ae2fbb17acb8"
+        ],
+        "seqIndexColumnIds": [
+          "a592a3f5-a021-531c-990a-ae2fbb17acb8"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "e1e8b14a-8ada-5aa7-b05d-b84e4484adbb": {
+        "id": "e1e8b14a-8ada-5aa7-b05d-b84e4484adbb",
+        "name": "uq_estudiante_1",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "indexColumnIds": [
+          "7c21ee32-2145-563c-b260-5a57d7e49ae2"
+        ],
+        "seqIndexColumnIds": [
+          "7c21ee32-2145-563c-b260-5a57d7e49ae2"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "e3039a1a-c243-5116-bb01-bc304a70366e": {
+        "id": "e3039a1a-c243-5116-bb01-bc304a70366e",
+        "name": "uq_estudiante_2",
+        "tableId": "5ea7de1f-4079-5bc8-9fef-8063bff225a3",
+        "indexColumnIds": [
+          "819d65b8-7cc6-500a-bb81-c4ab4d7cd68e"
+        ],
+        "seqIndexColumnIds": [
+          "819d65b8-7cc6-500a-bb81-c4ab4d7cd68e"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "7597fccb-0cfa-54fa-8a72-47410f43097c": {
+        "id": "7597fccb-0cfa-54fa-8a72-47410f43097c",
+        "name": "uq_antecedente_academico_1",
+        "tableId": "0fcfc8aa-6a06-5e3e-8631-fd96f4e06226",
+        "indexColumnIds": [
+          "163b695b-b633-57c5-8b2c-63a1e1adaf67",
+          "3909fb4b-9be3-538d-916d-30b4945f2de8"
+        ],
+        "seqIndexColumnIds": [
+          "163b695b-b633-57c5-8b2c-63a1e1adaf67",
+          "3909fb4b-9be3-538d-916d-30b4945f2de8"
+        ],
+        "unique": true,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      }
+    },
+    "indexColumnEntities": {
+      "c23c6585-d450-5478-a010-58373f98b8c6": {
+        "id": "c23c6585-d450-5478-a010-58373f98b8c6",
+        "indexId": "e0efe581-fbf7-50ff-a1aa-f7963f5b68fc",
+        "columnId": "d4c9e396-48c5-52e8-bb75-0f5fddd42d8b",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "275f82de-90e6-53b6-8a25-c6941d28a9da": {
+        "id": "275f82de-90e6-53b6-8a25-c6941d28a9da",
+        "indexId": "644f5bdf-5e34-5524-8abb-c97f59060404",
+        "columnId": "aea1d982-9646-5908-899c-1b2b90c78e43",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "6a62f880-8bee-5bbe-95e5-72a4d6aee549": {
+        "id": "6a62f880-8bee-5bbe-95e5-72a4d6aee549",
+        "indexId": "644f5bdf-5e34-5524-8abb-c97f59060404",
+        "columnId": "9a02c211-965a-5c94-bb53-913232f6a36b",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "ef1d1067-ffd5-51ec-9587-415a0d97110f": {
+        "id": "ef1d1067-ffd5-51ec-9587-415a0d97110f",
+        "indexId": "db927f25-c48c-5972-b90a-e608a683939c",
+        "columnId": "1e0ce814-e4d2-5a16-812c-2551612078d4",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "367e2a7e-713a-543e-8fe4-c12867ec8d8b": {
+        "id": "367e2a7e-713a-543e-8fe4-c12867ec8d8b",
+        "indexId": "db927f25-c48c-5972-b90a-e608a683939c",
+        "columnId": "bcfb0946-b7de-592a-8a17-4605abe077a2",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "869e39be-8002-564a-af52-73d135640b75": {
+        "id": "869e39be-8002-564a-af52-73d135640b75",
+        "indexId": "e4bc92cf-b10c-5d32-97da-a20af805d05a",
+        "columnId": "3d1045b5-048a-5f46-868f-c34fa4a532b3",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "d87772ac-32a0-58e7-9aea-42f72ec75b08": {
+        "id": "d87772ac-32a0-58e7-9aea-42f72ec75b08",
+        "indexId": "e4bc92cf-b10c-5d32-97da-a20af805d05a",
+        "columnId": "72e26685-5428-514c-b8ca-42954b06d0ce",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "a592a3f5-a021-531c-990a-ae2fbb17acb8": {
+        "id": "a592a3f5-a021-531c-990a-ae2fbb17acb8",
+        "indexId": "900911eb-9919-5ea3-b496-0318086cfc78",
+        "columnId": "6a0ccd4c-6ac4-5256-9be6-446a9b7e8b74",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "7c21ee32-2145-563c-b260-5a57d7e49ae2": {
+        "id": "7c21ee32-2145-563c-b260-5a57d7e49ae2",
+        "indexId": "e1e8b14a-8ada-5aa7-b05d-b84e4484adbb",
+        "columnId": "283fef53-8daa-5b6d-b316-2903dfbdcb27",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "819d65b8-7cc6-500a-bb81-c4ab4d7cd68e": {
+        "id": "819d65b8-7cc6-500a-bb81-c4ab4d7cd68e",
+        "indexId": "e3039a1a-c243-5116-bb01-bc304a70366e",
+        "columnId": "a858f6d6-f078-507a-8b77-775408cfa527",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "163b695b-b633-57c5-8b2c-63a1e1adaf67": {
+        "id": "163b695b-b633-57c5-8b2c-63a1e1adaf67",
+        "indexId": "7597fccb-0cfa-54fa-8a72-47410f43097c",
+        "columnId": "ed6991f8-41d1-52d8-98e9-07a880ad2331",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      },
+      "3909fb4b-9be3-538d-916d-30b4945f2de8": {
+        "id": "3909fb4b-9be3-538d-916d-30b4945f2de8",
+        "indexId": "7597fccb-0cfa-54fa-8a72-47410f43097c",
+        "columnId": "b9bc58b2-704b-5b80-a6f7-71bfeb979338",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1790974800000,
+          "createAt": 1790974800000
+        }
+      }
+    },
+    "memoEntities": {}
+  }
+}

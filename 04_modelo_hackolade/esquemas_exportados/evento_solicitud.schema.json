@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "title": "evento_solicitud",
+  "description": "Un evento del seguimiento de una solicitud. Los campos opcionales dependen del tipo de evento",
+  "required": [
+    "id_solicitud_cambio",
+    "secuencia",
+    "tipo",
+    "fecha",
+    "actor",
+    "detalle"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "_id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{24}$"
+    },
+    "id_solicitud_cambio": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Referencia a expediente_solicitud.id_solicitud_cambio"
+    },
+    "secuencia": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "tipo": {
+      "enum": [
+        "REGISTRO",
+        "NOTIFICACION",
+        "APORTE_ACADEMICO",
+        "RESOLUCION",
+        "CANCELACION"
+      ]
+    },
+    "fecha": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "actor": {
+      "type": "object",
+      "required": [
+        "rol",
+        "codigo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "rol": {
+          "enum": [
+            "ESTUDIANTE",
+            "DOCENTE",
+            "GESTOR",
+            "SISTEMA"
+          ]
+        },
+        "codigo": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 20
+        }
+      }
+    },
+    "detalle": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 600
+    },
+    "canal": {
+      "enum": [
+        "PORTAL",
+        "CORREO"
+      ]
+    },
+    "adjuntos": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "nombre",
+          "tipo",
+          "tamano_kb"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 120
+          },
+          "tipo": {
+            "enum": [
+              "application/pdf",
+              "image/png",
+              "image/jpeg"
+            ]
+          },
+          "tamano_kb": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10240
+          }
+        }
+      }
+    },
+    "aporte": {
+      "type": "object",
+      "description": "Solo en eventos APORTE_ACADEMICO: información del docente, que no decide la solicitud",
+      "required": [
+        "docente",
+        "observacion"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "docente": {
+          "type": "object",
+          "required": [
+            "codigo",
+            "nombre_completo"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "codigo": {
+              "type": "string",
+              "pattern": "^D[0-9]{4}$"
+            },
+            "nombre_completo": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 181
+            }
+          }
+        },
+        "observacion": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 600
+        }
+      }
+    },
+    "resultado": {
+      "enum": [
+        "APROBADA",
+        "RECHAZADA"
+      ]
+    }
+  }
+}

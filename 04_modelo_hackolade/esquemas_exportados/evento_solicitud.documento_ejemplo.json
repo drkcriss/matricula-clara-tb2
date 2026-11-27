@@ -1,0 +1,14 @@
+{
+  "id_solicitud_cambio": 1,
+  "secuencia": 1,
+  "tipo": "REGISTRO",
+  "fecha": {
+    "$date": "2025-08-18T14:01:00Z"
+  },
+  "actor": {
+    "rol": "ESTUDIANTE",
+    "codigo": "E20240361"
+  },
+  "detalle": "El estudiante registró la solicitud de cambio de sección.",
+  "canal": "PORTAL"
+}

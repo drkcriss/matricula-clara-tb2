@@ -1,0 +1,70 @@
+{
+  "id_seccion": 416,
+  "periodo": "2026-20",
+  "curso": {
+    "codigo": "PRG101",
+    "nombre": "Fundamentos de Programación",
+    "creditos": 4
+  },
+  "codigo_seccion": "M01",
+  "tipo_dictado": "SINCRONA",
+  "estado": "ABIERTA",
+  "capacidad": 38,
+  "vacantes_referenciales": {
+    "valor": 13,
+    "actualizado_en": {
+      "$date": "2026-08-19T17:00:00Z"
+    }
+  },
+  "docentes": [
+    {
+      "codigo": "D0011",
+      "nombre_completo": "Martín Paredes Rosales"
+    }
+  ],
+  "bloques": [
+    {
+      "dia_semana": 1,
+      "dia": "lunes",
+      "hora_inicio": "11:00",
+      "hora_fin": "13:00"
+    },
+    {
+      "dia_semana": 5,
+      "dia": "viernes",
+      "hora_inicio": "11:00",
+      "hora_fin": "13:00"
+    }
+  ],
+  "gestor_responsable": {
+    "codigo": "G001",
+    "nombre_completo": "Óscar Alvarado Villanueva"
+  },
+  "planes": [
+    {
+      "plan": "ISW-2023",
+      "ciclo_sugerido": 1,
+      "es_obligatorio": true,
+      "prerrequisitos": []
+    },
+    {
+      "plan": "ISW-2026",
+      "ciclo_sugerido": 1,
+      "es_obligatorio": true,
+      "prerrequisitos": []
+    },
+    {
+      "plan": "ISI-2023",
+      "ciclo_sugerido": 1,
+      "es_obligatorio": true,
+      "prerrequisitos": []
+    },
+    {
+      "plan": "CCO-2023",
+      "ciclo_sugerido": 1,
+      "es_obligatorio": true,
+      "prerrequisitos": []
+    }
+  ],
+  "turno": "MAÑANA"
+}
