@@ -1,0 +1,48 @@
+﻿id_curso,codigo,nombre,creditos
+1,PRG101,Fundamentos de Programación,4.0
+2,PRG102,Programación Orientada a Objetos,4.0
+3,PRG201,Algoritmos y Estructuras de Datos,4.0
+4,PRG202,Diseño de Patrones de Software,4.0
+5,PRG301,Complejidad Algorítmica,4.0
+6,PRG302,Programación Concurrente y Distribuida,4.0
+7,MAT101,Matemática Básica,4.0
+8,MAT102,Cálculo I,4.0
+9,MAT103,Matemática Discreta,4.0
+10,MAT201,Cálculo II,4.0
+11,MAT202,Álgebra Lineal,4.0
+12,EST201,Estadística Aplicada,4.0
+13,EST301,Probabilidad e Inferencia,4.0
+14,COM101,Comprensión y Producción de Lenguaje,3.0
+15,COM102,Redacción Académica,3.0
+16,HUM101,Ética y Ciudadanía,3.0
+17,HUM201,Seminario de Investigación Académica,3.0
+18,ING101,Introducción a la Ingeniería,3.0
+19,CCO101,Introducción a la Computación,3.0
+20,FIS101,Física para Computación,4.0
+21,ADM101,Fundamentos de Gestión Empresarial,3.0
+22,BDD201,Diseño de Base de Datos,4.0
+23,BDD301,Administración de Base de Datos,4.0
+24,BDD302,Bases de Datos No Relacionales,3.0
+25,SWE201,Ingeniería de Requisitos,4.0
+26,SWE202,Interacción Humano-Computador,3.5
+27,SWE301,Arquitectura de Software,4.0
+28,SWE302,Aseguramiento de Calidad de Software,4.0
+29,SWE303,Desarrollo de Aplicaciones Web,4.0
+30,SWE304,Desarrollo de Aplicaciones Móviles,4.0
+31,SIS201,Procesos de Negocio,4.0
+32,SIS202,Sistemas de Información Empresarial,4.0
+33,SIS301,Arquitectura Empresarial,4.0
+34,SIS302,Inteligencia de Negocios,4.0
+35,SIS303,Gestión de Proyectos de TI,3.0
+36,SIS304,Gobierno y Auditoría de TI,3.0
+37,SIS305,Transformación Digital,3.0
+38,SIS306,Analítica de Datos,4.0
+39,ARQ201,Arquitectura de Computadoras,4.0
+40,SOP301,Sistemas Operativos,4.0
+41,RED301,Redes y Comunicaciones,4.0
+42,SEG301,Seguridad de la Información,3.0
+43,CCO201,Teoría de la Computación,4.0
+44,CCO301,Inteligencia Artificial,4.0
+45,CCO302,Aprendizaje Automático,4.0
+46,CCO303,Computación Gráfica,4.0
+47,CCO304,Compiladores,4.0

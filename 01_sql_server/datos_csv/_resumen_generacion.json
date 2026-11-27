@@ -1,0 +1,41 @@
+{
+  "semilla": 16713,
+  "fecha_corte_lima": "2026-08-19T12:00:00",
+  "sql_server": {
+    "carrera": 3,
+    "plan_estudio": 4,
+    "curso": 47,
+    "curso_plan": 120,
+    "prerrequisito": 111,
+    "estudiante": 1800,
+    "antecedente_academico": 21854,
+    "periodo_academico": 3,
+    "gestor_matricula": 8,
+    "seccion": 678,
+    "bloque_horario": 1052,
+    "docente": 120,
+    "asignacion_docente": 744,
+    "matricula": 4032,
+    "detalle_matricula": 18252,
+    "inscripcion_seccion": 18761,
+    "solicitud_cambio": 856
+  },
+  "total_filas_sql": 68445,
+  "mongodb": {
+    "oferta_seccion": 263,
+    "expediente_solicitud": 856,
+    "evento_solicitud": 3498
+  },
+  "solicitudes_por_estado": {
+    "PENDIENTE": 85,
+    "APROBADA": 509,
+    "RECHAZADA": 188,
+    "CANCELADA": 74
+  },
+  "secciones_periodo_vigente_por_estado": {
+    "BORRADOR": 9,
+    "ABIERTA": 248,
+    "CERRADA": 6
+  },
+  "secciones_llenas_periodo_vigente": 73
+}
