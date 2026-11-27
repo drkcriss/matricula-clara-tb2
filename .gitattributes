@@ -1,0 +1,6 @@
+# Los archivos se guardan tal como están, con los saltos de línea de Windows.
+* -text
+*.sqlplan binary
+*.png binary
+*.jpg binary
+*.pdf binary
