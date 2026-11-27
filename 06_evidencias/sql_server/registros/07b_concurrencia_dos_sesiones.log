@@ -1,0 +1,26 @@
+===== PREPARACION =====
+Changed database context to 'MatriculaClara_TB2_Dev'.
+seccion_de_prueba|capacidad|vacantes|estado
+-----------------|---------|--------|------
+ZC1|1|1|ABIERTA
+PRUEBA_PREPARADA: una vacante para dos estudiantes
+===== SESION A =====
+Changed database context to 'MatriculaClara_TB2_Dev'.
+A 12:47:37.109 | vacantes de la sección ZC1 antes de empezar = 1
+A 12:47:37.113 | tomó la última vacante; mantiene la transacción abierta 8 s (la fila de la sección sigue bloqueada)
+A 12:47:45.119 | COMMIT: matrícula confirmada
+===== SESION B =====
+Changed database context to 'MatriculaClara_TB2_Dev'.
+B 12:47:39.172 | intenta matricularse en la misma sección
+B 12:47:45.123 | esperó 5951 ms y recibió el error 52013: La sección ya no tiene vacantes.
+===== ESTADO FINAL =====
+Changed database context to 'MatriculaClara_TB2_Dev'.
+curso|seccion|capacidad|inscritos_vigentes|vacantes
+-----|-------|---------|------------------|--------
+PRG101|ZC1|1|1|0
+estudiante|sesion|inscripciones_vigentes
+----------|------|----------------------
+P900001|A|1
+P900002|B|0
+
+Para volver al estado inicial: reconstruir_base.cmd

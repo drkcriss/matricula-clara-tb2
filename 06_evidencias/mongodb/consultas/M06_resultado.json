@@ -1,0 +1,51 @@
+[
+ {
+  "resueltas": 148,
+  "aprobadas": 110,
+  "categoria": "TRABAJO",
+  "aprobacion_pct": 74.3,
+  "horas_promedio": 39.3
+ },
+ {
+  "resueltas": 136,
+  "aprobadas": 103,
+  "categoria": "PREFERENCIA_HORARIO",
+  "aprobacion_pct": 75.7,
+  "horas_promedio": 39.8
+ },
+ {
+  "resueltas": 96,
+  "aprobadas": 64,
+  "categoria": "SALUD",
+  "aprobacion_pct": 66.7,
+  "horas_promedio": 38.4
+ },
+ {
+  "resueltas": 91,
+  "aprobadas": 63,
+  "categoria": "FAMILIAR",
+  "aprobacion_pct": 69.2,
+  "horas_promedio": 39.4
+ },
+ {
+  "resueltas": 89,
+  "aprobadas": 72,
+  "categoria": "TRASLADO",
+  "aprobacion_pct": 80.9,
+  "horas_promedio": 39.4
+ },
+ {
+  "resueltas": 87,
+  "aprobadas": 59,
+  "categoria": "MODALIDAD",
+  "aprobacion_pct": 67.8,
+  "horas_promedio": 41.8
+ },
+ {
+  "resueltas": 50,
+  "aprobadas": 38,
+  "categoria": "GRUPO_DE_ESTUDIO",
+  "aprobacion_pct": 76,
+  "horas_promedio": 39.2
+ }
+]

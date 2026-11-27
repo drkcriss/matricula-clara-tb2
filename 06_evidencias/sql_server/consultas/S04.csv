@@ -1,0 +1,7 @@
+﻿dia,inicio,fin,curso,nombre_curso,seccion,tipo_dictado
+martes,13:00,15:00,PRG201,Algoritmos y Estructuras de Datos,T03,MIXTA
+martes,18:00,20:00,BDD201,Diseño de Base de Datos,N02,SINCRONA
+martes,21:00,23:00,COM102,Redacción Académica,N03,SINCRONA
+miércoles,21:00,23:00,SWE201,Ingeniería de Requisitos,N01,MIXTA
+sábado,18:00,20:00,BDD201,Diseño de Base de Datos,N02,SINCRONA
+sábado,21:00,23:00,COM102,Redacción Académica,N03,SINCRONA

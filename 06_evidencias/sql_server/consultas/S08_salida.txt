@@ -1,0 +1,8 @@
+gestor|nombre|resueltas|aprobadas|rechazadas|aprobacion_pct|horas_promedio
+------|------|---------|---------|----------|--------------|--------------
+G002|Paula Medina Luna|156|114|42|73.1|39.2
+G001|Óscar Alvarado Villanueva|151|118|33|78.1|39.2
+G004|Ana Lucía Vásquez Ríos|113|75|38|66.4|41.0
+G005|Milagros Maldonado Guerrero|81|56|25|69.1|41.9
+G003|Gabriela Salas Valdivia|81|61|20|75.3|37.8
+G007|Gabriela Salas Romero|52|41|11|78.8|38.1

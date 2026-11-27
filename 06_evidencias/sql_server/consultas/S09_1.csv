@@ -1,0 +1,86 @@
+﻿orden,id_solicitud_cambio,fecha_solicitud,curso,seccion_origen,seccion_destino,vacantes_destino,diagnostico,detalle
+1,748,2026-08-17 17:41:32.000,MAT103,T03,M03,0,SIN_VACANTES,"El destino no tiene vacantes, o las comprometen solicitudes anteriores."
+2,751,2026-08-17 18:14:45.000,PRG102,T01,N02,7,VIABLE,Hay vacante y el horario es compatible.
+3,754,2026-08-17 21:39:58.000,BDD201,N02,V01,16,VIABLE,Hay vacante y el horario es compatible.
+4,755,2026-08-17 21:47:30.000,SWE201,M02,T02,15,VIABLE,Hay vacante y el horario es compatible.
+5,756,2026-08-17 22:39:22.000,MAT101,N01,M03,5,VIABLE,Hay vacante y el horario es compatible.
+6,758,2026-08-18 00:26:59.000,ING101,N02,N03,0,SIN_VACANTES,"El destino no tiene vacantes, o las comprometen solicitudes anteriores."
+7,760,2026-08-18 01:37:29.000,BDD302,T01,T02,6,VIABLE,Hay vacante y el horario es compatible.
+8,762,2026-08-18 02:24:25.000,MAT201,T01,N01,11,VIABLE,Hay vacante y el horario es compatible.
+9,763,2026-08-18 02:29:29.000,MAT202,T01,N01,14,VIABLE,Hay vacante y el horario es compatible.
+10,765,2026-08-18 03:22:33.000,PRG201,T01,V01,15,VIABLE,Hay vacante y el horario es compatible.
+11,767,2026-08-18 03:50:58.000,SWE303,M01,T01,7,VIABLE,Hay vacante y el horario es compatible.
+12,768,2026-08-18 04:18:49.000,MAT101,M02,T01,2,VIABLE,Hay vacante y el horario es compatible.
+13,773,2026-08-18 04:55:14.000,HUM201,T02,N02,14,VIABLE,Hay vacante y el horario es compatible.
+14,775,2026-08-18 06:04:09.000,BDD201,T01,N02,16,VIABLE,Hay vacante y el horario es compatible.
+15,776,2026-08-18 06:10:34.000,HUM201,T01,N01,6,VIABLE,Hay vacante y el horario es compatible.
+16,777,2026-08-18 07:08:58.000,HUM201,N01,N02,13,VIABLE,Hay vacante y el horario es compatible.
+17,779,2026-08-18 08:50:18.000,HUM101,T04,N03,3,VIABLE,Hay vacante y el horario es compatible.
+18,780,2026-08-18 08:50:47.000,ARQ201,N02,V01,7,VIABLE,Hay vacante y el horario es compatible.
+19,782,2026-08-18 09:37:55.000,SIS202,N01,T01,4,VIABLE,Hay vacante y el horario es compatible.
+20,785,2026-08-18 10:30:05.000,SWE303,T01,N02,6,VIABLE,Hay vacante y el horario es compatible.
+21,786,2026-08-18 10:48:29.000,HUM101,T01,T04,5,VIABLE,Hay vacante y el horario es compatible.
+22,787,2026-08-18 10:59:01.000,HUM101,N02,V01,9,VIABLE,Hay vacante y el horario es compatible.
+23,788,2026-08-18 12:17:00.000,CCO101,N01,T01,4,VIABLE,Hay vacante y el horario es compatible.
+24,789,2026-08-18 13:15:12.000,PRG202,M01,V01,8,VIABLE,Hay vacante y el horario es compatible.
+25,792,2026-08-18 14:38:53.000,EST301,M01,T01,0,SIN_VACANTES,"El destino no tiene vacantes, o las comprometen solicitudes anteriores."
+26,793,2026-08-18 14:46:16.000,ING101,N01,M03,5,VIABLE,Hay vacante y el horario es compatible.
+27,794,2026-08-18 15:41:31.000,HUM201,T02,N03,9,VIABLE,Hay vacante y el horario es compatible.
+28,796,2026-08-18 15:50:37.000,MAT103,N01,T02,14,VIABLE,Hay vacante y el horario es compatible.
+29,797,2026-08-18 16:02:39.000,ADM101,N02,T04,7,VIABLE,Hay vacante y el horario es compatible.
+30,798,2026-08-18 16:04:14.000,HUM201,N02,N01,6,VIABLE,Hay vacante y el horario es compatible.
+31,799,2026-08-18 17:36:48.000,COM101,T01,V02,0,SIN_VACANTES,"El destino no tiene vacantes, o las comprometen solicitudes anteriores."
+32,801,2026-08-18 17:57:59.000,PRG102,N02,T01,15,VIABLE,Hay vacante y el horario es compatible.
+33,802,2026-08-18 18:51:07.000,HUM201,N03,N01,5,VIABLE,Hay vacante y el horario es compatible.
+34,803,2026-08-18 18:51:54.000,SIS306,N01,T01,10,CRUCE_DE_HORARIO,Se cruza con SIS305 T01 (martes 17:00-19:00).
+35,804,2026-08-18 19:06:54.000,MAT102,T02,M01,9,VIABLE,Hay vacante y el horario es compatible.
+36,805,2026-08-18 19:32:34.000,CCO201,M01,N01,15,VIABLE,Hay vacante y el horario es compatible.
+37,806,2026-08-18 19:36:03.000,MAT102,T03,N04,4,VIABLE,Hay vacante y el horario es compatible.
+38,808,2026-08-18 20:11:36.000,SIS305,M01,T01,9,CRUCE_DE_HORARIO,Se cruza con SIS306 T01 (martes 17:00-19:00).
+39,809,2026-08-18 20:12:46.000,MAT102,N01,M01,8,CRUCE_DE_HORARIO,Se cruza con BDD201 M03 (lunes 11:00-13:00).
+40,810,2026-08-18 20:54:41.000,PRG101,T03,N03,10,VIABLE,Hay vacante y el horario es compatible.
+41,811,2026-08-18 21:17:10.000,SWE302,T01,T02,3,VIABLE,Hay vacante y el horario es compatible.
+42,812,2026-08-18 21:48:13.000,ARQ201,M01,V01,6,VIABLE,Hay vacante y el horario es compatible.
+43,813,2026-08-18 22:03:41.000,ARQ201,M02,M01,7,VIABLE,Hay vacante y el horario es compatible.
+44,814,2026-08-18 22:14:55.000,SEG301,M01,T01,1,VIABLE,Hay vacante y el horario es compatible.
+45,815,2026-08-18 22:33:18.000,SWE304,T01,V01,2,VIABLE,Hay vacante y el horario es compatible.
+46,816,2026-08-18 23:01:40.000,BDD201,T04,N02,15,VIABLE,Hay vacante y el horario es compatible.
+47,817,2026-08-18 23:15:12.000,PRG202,M01,N01,7,VIABLE,Hay vacante y el horario es compatible.
+48,818,2026-08-18 23:49:33.000,MAT103,T01,T02,13,VIABLE,Hay vacante y el horario es compatible.
+49,819,2026-08-19 00:03:45.000,PRG301,M01,M02,0,SIN_VACANTES,"El destino no tiene vacantes, o las comprometen solicitudes anteriores."
+50,820,2026-08-19 00:32:12.000,ARQ201,T01,N01,13,VIABLE,Hay vacante y el horario es compatible.
+51,821,2026-08-19 00:36:06.000,MAT103,T03,N01,17,VIABLE,Hay vacante y el horario es compatible.
+52,822,2026-08-19 01:05:34.000,PRG102,M01,M03,20,VIABLE,Hay vacante y el horario es compatible.
+53,823,2026-08-19 01:30:36.000,SIS305,M01,T01,9,CRUCE_DE_HORARIO,Se cruza con SIS306 T01 (martes 17:00-19:00).
+54,824,2026-08-19 01:33:10.000,EST201,V02,N01,21,VIABLE,Hay vacante y el horario es compatible.
+55,825,2026-08-19 01:36:39.000,COM102,M03,N03,11,VIABLE,Hay vacante y el horario es compatible.
+56,826,2026-08-19 01:44:58.000,ADM101,M03,T04,6,VIABLE,Hay vacante y el horario es compatible.
+57,827,2026-08-19 02:10:03.000,SIS306,T01,N01,6,VIABLE,Hay vacante y el horario es compatible.
+58,829,2026-08-19 02:45:20.000,MAT102,M01,T01,3,VIABLE,Hay vacante y el horario es compatible.
+59,830,2026-08-19 02:57:04.000,PRG202,N01,V01,7,VIABLE,Hay vacante y el horario es compatible.
+60,831,2026-08-19 04:11:13.000,SWE201,T02,N02,15,VIABLE,Hay vacante y el horario es compatible.
+61,832,2026-08-19 04:20:06.000,PRG102,N03,M02,8,VIABLE,Hay vacante y el horario es compatible.
+62,833,2026-08-19 05:08:22.000,SWE302,N01,N02,23,VIABLE,Hay vacante y el horario es compatible.
+63,834,2026-08-19 05:08:36.000,MAT101,M03,T02,0,SIN_VACANTES,"El destino no tiene vacantes, o las comprometen solicitudes anteriores."
+64,835,2026-08-19 05:14:52.000,PRG102,M02,T02,22,VIABLE,Hay vacante y el horario es compatible.
+65,836,2026-08-19 05:19:35.000,RED301,M01,T01,3,VIABLE,Hay vacante y el horario es compatible.
+66,837,2026-08-19 05:23:57.000,MAT101,V03,N01,15,VIABLE,Hay vacante y el horario es compatible.
+67,838,2026-08-19 05:26:45.000,COM101,N02,T03,3,VIABLE,Hay vacante y el horario es compatible.
+68,839,2026-08-19 06:01:43.000,PRG102,M02,T02,21,VIABLE,Hay vacante y el horario es compatible.
+69,840,2026-08-19 06:11:42.000,HUM201,M01,T02,14,VIABLE,Hay vacante y el horario es compatible.
+70,841,2026-08-19 06:17:18.000,RED301,T01,N02,13,VIABLE,Hay vacante y el horario es compatible.
+71,842,2026-08-19 06:35:21.000,MAT202,T01,N01,13,VIABLE,Hay vacante y el horario es compatible.
+72,843,2026-08-19 06:47:56.000,MAT202,N01,M01,1,VIABLE,Hay vacante y el horario es compatible.
+73,844,2026-08-19 07:08:22.000,COM102,M01,T01,24,VIABLE,Hay vacante y el horario es compatible.
+74,845,2026-08-19 07:09:08.000,PRG101,T04,T01,24,CRUCE_DE_HORARIO,Se cruza con COM101 T01 (martes 13:00-15:00).
+75,846,2026-08-19 07:42:59.000,FIS101,M01,T01,11,VIABLE,Hay vacante y el horario es compatible.
+76,847,2026-08-19 07:56:09.000,COM101,T01,N01,8,VIABLE,Hay vacante y el horario es compatible.
+77,848,2026-08-19 09:22:59.000,MAT102,M03,T02,18,VIABLE,Hay vacante y el horario es compatible.
+78,849,2026-08-19 09:29:27.000,ING101,M03,T02,7,VIABLE,Hay vacante y el horario es compatible.
+79,850,2026-08-19 09:31:54.000,SWE304,T01,N02,12,VIABLE,Hay vacante y el horario es compatible.
+80,851,2026-08-19 09:49:57.000,ING101,N03,T02,6,VIABLE,Hay vacante y el horario es compatible.
+81,852,2026-08-19 10:29:09.000,COM101,T03,N02,10,VIABLE,Hay vacante y el horario es compatible.
+82,853,2026-08-19 11:04:51.000,SWE201,N01,T01,1,VIABLE,Hay vacante y el horario es compatible.
+83,854,2026-08-19 11:06:06.000,PRG101,N01,T01,24,VIABLE,Hay vacante y el horario es compatible.
+84,855,2026-08-19 11:08:26.000,MAT102,N04,M01,9,VIABLE,Hay vacante y el horario es compatible.
+85,856,2026-08-19 11:50:46.000,ADM101,V01,N01,10,VIABLE,Hay vacante y el horario es compatible.

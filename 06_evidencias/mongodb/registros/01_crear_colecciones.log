@@ -1,0 +1,25 @@
+BASE: matricula_clara_tb2 | MongoDB 9.0.8
+[
+  {
+    coleccion: 'evento_solicitud',
+    usa_jsonSchema: true,
+    nivel: 'strict',
+    accion: 'error',
+    indices: '_id_, ux_evento_solicitud_secuencia, ix_evento_tipo_fecha'
+  },
+  {
+    coleccion: 'expediente_solicitud',
+    usa_jsonSchema: true,
+    nivel: 'strict',
+    accion: 'error',
+    indices: '_id_, ux_expediente_id_solicitud, ix_expediente_estado_fecha, ix_expediente_estudiante'
+  },
+  {
+    coleccion: 'oferta_seccion',
+    usa_jsonSchema: true,
+    nivel: 'strict',
+    accion: 'error',
+    indices: '_id_, ux_oferta_id_seccion, ix_oferta_curso_estado, ix_oferta_bloques'
+  }
+]
+COLECCIONES_CREADAS

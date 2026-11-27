@@ -1,0 +1,184 @@
+[
+ {
+  "codigo_seccion": "M01",
+  "tipo_dictado": "SINCRONA",
+  "capacidad": 43,
+  "vacantes_referenciales": {
+   "valor": 19
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Leonardo Valencia Díaz"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "lunes",
+    "hora_inicio": "11:00",
+    "hora_fin": "13:00"
+   },
+   {
+    "dia": "jueves",
+    "hora_inicio": "11:00",
+    "hora_fin": "13:00"
+   }
+  ]
+ },
+ {
+  "codigo_seccion": "T03",
+  "tipo_dictado": "SINCRONA",
+  "capacidad": 37,
+  "vacantes_referenciales": {
+   "valor": 16
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Héctor Paredes Calderón"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "martes",
+    "hora_inicio": "17:00",
+    "hora_fin": "19:00"
+   },
+   {
+    "dia": "sábado",
+    "hora_inicio": "17:00",
+    "hora_fin": "19:00"
+   }
+  ]
+ },
+ {
+  "codigo_seccion": "V01",
+  "tipo_dictado": "ASINCRONA",
+  "capacidad": 45,
+  "vacantes_referenciales": {
+   "valor": 16
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Héctor Vega Romero"
+   }
+  ],
+  "bloques": []
+ },
+ {
+  "codigo_seccion": "N02",
+  "tipo_dictado": "SINCRONA",
+  "capacidad": 33,
+  "vacantes_referenciales": {
+   "valor": 15
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Mariana Montoya Tapia"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "martes",
+    "hora_inicio": "18:00",
+    "hora_fin": "20:00"
+   },
+   {
+    "dia": "sábado",
+    "hora_inicio": "18:00",
+    "hora_fin": "20:00"
+   }
+  ]
+ },
+ {
+  "codigo_seccion": "T04",
+  "tipo_dictado": "SINCRONA",
+  "capacidad": 40,
+  "vacantes_referenciales": {
+   "valor": 15
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Héctor Paredes Calderón"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "martes",
+    "hora_inicio": "15:00",
+    "hora_fin": "17:00"
+   },
+   {
+    "dia": "viernes",
+    "hora_inicio": "15:00",
+    "hora_fin": "17:00"
+   }
+  ]
+ },
+ {
+  "codigo_seccion": "T01",
+  "tipo_dictado": "MIXTA",
+  "capacidad": 33,
+  "vacantes_referenciales": {
+   "valor": 10
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Samuel Huamán Campos"
+   },
+   {
+    "nombre_completo": "Melissa Peña Reyes"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "viernes",
+    "hora_inicio": "13:00",
+    "hora_fin": "15:00"
+   }
+  ]
+ },
+ {
+  "codigo_seccion": "M03",
+  "tipo_dictado": "MIXTA",
+  "capacidad": 34,
+  "vacantes_referenciales": {
+   "valor": 8
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Samuel Huamán Campos"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "lunes",
+    "hora_inicio": "11:00",
+    "hora_fin": "13:00"
+   }
+  ]
+ },
+ {
+  "codigo_seccion": "N01",
+  "tipo_dictado": "SINCRONA",
+  "capacidad": 41,
+  "vacantes_referenciales": {
+   "valor": 3
+  },
+  "docentes": [
+   {
+    "nombre_completo": "Héctor Vega Romero"
+   }
+  ],
+  "bloques": [
+   {
+    "dia": "jueves",
+    "hora_inicio": "21:00",
+    "hora_fin": "23:00"
+   },
+   {
+    "dia": "sábado",
+    "hora_inicio": "21:00",
+    "hora_fin": "23:00"
+   }
+  ]
+ }
+]

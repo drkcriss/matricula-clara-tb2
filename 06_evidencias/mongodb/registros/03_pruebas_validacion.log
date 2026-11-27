@@ -1,0 +1,40 @@
+FECHA_EJECUCION: 2026-11-27T00:32:00.369Z | MongoDB 9.0.8 | base matricula_clara_tb2
+O01 | oferta_seccion | Documento completo y coherente | Aceptado | Aceptado | SI
+O02 | oferta_seccion | capacidad = 0 (mínimo 1) | Rechazado (121) | Rechazado (121): capacidad: minimum {"minimum":1} | SI
+O03 | oferta_seccion | estado = 'LLENA' (no está en la lista permitida) | Rechazado (121) | Rechazado (121): estado: enum {"enum":["BORRADOR","ABIERTA","CERRADA"]} | SI
+O04 | oferta_seccion | hora_inicio = '25:00' (patrón HH:MM) | Rechazado (121) | Rechazado (121): bloques.hora_inicio: pattern {"pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"} | SI
+O05 | oferta_seccion | Falta el campo obligatorio curso | Rechazado (121) | Rechazado (121): required ["curso"] | SI
+O06 | oferta_seccion | Campo no previsto cupos_reservados (aquí no se reservan vacantes) | Rechazado (121) | Rechazado (121): additionalProperties ["cupos_reservados"] | SI
+O07 | oferta_seccion | vacantes_referenciales.valor (40) mayor que capacidad (30) | Rechazado (121) | Rechazado (121): $expr {"$expr":{"$lte":["$vacantes_referenciales.valor","$capacidad"]}} | SI
+O08 | oferta_seccion | Actualizar el documento válido con tipo_dictado = 'PRESENCIAL' | Rechazado (121) | Rechazado (121): tipo_dictado: enum {"enum":["SINCRONA","ASINCRONA","MIXTA"]} | SI
+O09 | oferta_seccion | Actualizar las vacantes referenciales del documento válido (12 a 11) | Aceptado | Aceptado | SI
+E01 | expediente_solicitud | Documento completo y coherente | Aceptado | Aceptado | SI
+E02 | expediente_solicitud | eventos_recientes con 4 elementos (el subconjunto admite 3) | Rechazado (121) | Rechazado (121): eventos_recientes: maxItems {"maxItems":3} | SI
+E03 | expediente_solicitud | estado_referencial = 'EN_REVISION' (no existe en SQL Server) | Rechazado (121) | Rechazado (121): estado_referencial: enum {"enum":["PENDIENTE","APROBADA","RECHAZADA","CANCELADA"]} | SI
+E04 | expediente_solicitud | motivo sin categoria | Rechazado (121) | Rechazado (121): motivo: required ["categoria"] | SI
+E05 | expediente_solicitud | registrada_en como texto en lugar de fecha | Rechazado (121) | Rechazado (121): registrada_en: bsonType {"bsonType":"date"} | SI
+E06 | expediente_solicitud | Agregar un cuarto evento al subconjunto con $push | Rechazado (121) | Rechazado (121): eventos_recientes: maxItems {"maxItems":3} | SI
+E07 | expediente_solicitud | Agregar un evento conservando solo los 3 más recientes ($push con $slice) | Aceptado | Aceptado | SI
+V01 | evento_solicitud | Evento REGISTRO con canal y adjunto | Aceptado | Aceptado | SI
+V02 | evento_solicitud | Evento APORTE_ACADEMICO con otra forma (aporte del docente, sin canal ni adjuntos) | Aceptado | Aceptado | SI
+V03 | evento_solicitud | tipo = 'LLAMADA' (no está en la lista permitida) | Rechazado (121) | Rechazado (121): tipo: enum {"enum":["REGISTRO","NOTIFICACION","APORTE_ACADEMICO","RESOLUCION","CANCELACION"]} | SI
+V04 | evento_solicitud | actor.rol = 'ADMINISTRADOR' | Rechazado (121) | Rechazado (121): actor.rol: enum {"enum":["ESTUDIANTE","DOCENTE","GESTOR","SISTEMA"]} | SI
+V05 | evento_solicitud | Adjunto con tamano_kb = -5 | Rechazado (121) | Rechazado (121): adjuntos.tamano_kb: minimum {"minimum":1} | SI
+V06 | evento_solicitud | Falta el campo obligatorio fecha | Rechazado (121) | Rechazado (121): required ["fecha"] | SI
+V07 | evento_solicitud | resultado = 'APROBADA CON OBSERVACIONES' (la decisión solo tiene dos valores) | Rechazado (121) | Rechazado (121): resultado: enum {"enum":["APROBADA","RECHAZADA"]} | SI
+{
+  casos: 23,
+  conformes: 23,
+  no_conformes: 0,
+  documentos_antes: {
+    oferta_seccion: 263,
+    expediente_solicitud: 856,
+    evento_solicitud: 3498
+  },
+  documentos_despues: {
+    oferta_seccion: 263,
+    expediente_solicitud: 856,
+    evento_solicitud: 3498
+  }
+}
+VALIDACION_CONFORME

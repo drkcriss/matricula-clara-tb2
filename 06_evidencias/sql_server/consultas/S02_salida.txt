@@ -1,0 +1,75 @@
+curso|nombre_curso|seccion|tipo_dictado|estado|capacidad|inscritos|vacantes|ocupacion_pct|solicitudes_pendientes_de_ingreso|otras_secciones_con_vacante
+-----|------------|-------|------------|------|---------|---------|--------|-------------|---------------------------------|---------------------------
+COM101|Comprensión y Producción de Lenguaje|V02|ASINCRONA|ABIERTA|28|28|0|100.0|1|5
+EST301|Probabilidad e Inferencia|T01|SINCRONA|ABIERTA|18|18|0|100.0|1|1
+ING101|Introducción a la Ingeniería|N03|MIXTA|ABIERTA|32|32|0|100.0|1|8
+MAT101|Matemática Básica|T02|MIXTA|ABIERTA|26|26|0|100.0|1|7
+MAT103|Matemática Discreta|M03|MIXTA|ABIERTA|29|29|0|100.0|1|5
+PRG301|Complejidad Algorítmica|M02|SINCRONA|ABIERTA|34|34|0|100.0|1|3
+ADM101|Fundamentos de Gestión Empresarial|M01|SINCRONA|ABIERTA|34|34|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|M03|SINCRONA|ABIERTA|32|32|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|N03|SINCRONA|ABIERTA|28|28|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|N04|SINCRONA|CERRADA|26|26|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|T01|SINCRONA|CERRADA|32|32|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|T02|MIXTA|ABIERTA|26|26|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|T03|SINCRONA|ABIERTA|28|28|0|100.0|0|4
+ADM101|Fundamentos de Gestión Empresarial|V01|ASINCRONA|ABIERTA|32|32|0|100.0|0|4
+BDD201|Diseño de Base de Datos|M02|MIXTA|ABIERTA|37|37|0|100.0|0|8
+BDD201|Diseño de Base de Datos|T02|MIXTA|ABIERTA|35|35|0|100.0|0|8
+BDD301|Administración de Base de Datos|M01|SINCRONA|ABIERTA|26|26|0|100.0|0|2
+BDD301|Administración de Base de Datos|M02|SINCRONA|ABIERTA|32|32|0|100.0|0|2
+BDD301|Administración de Base de Datos|N01|MIXTA|ABIERTA|28|28|0|100.0|0|2
+BDD302|Bases de Datos No Relacionales|M01|SINCRONA|ABIERTA|32|32|0|100.0|0|3
+BDD302|Bases de Datos No Relacionales|T01|SINCRONA|ABIERTA|28|28|0|100.0|0|3
+CCO201|Teoría de la Computación|V01|ASINCRONA|ABIERTA|30|30|0|100.0|0|2
+COM101|Comprensión y Producción de Lenguaje|M01|SINCRONA|ABIERTA|32|32|0|100.0|0|5
+COM101|Comprensión y Producción de Lenguaje|M02|SINCRONA|ABIERTA|36|36|0|100.0|0|5
+COM101|Comprensión y Producción de Lenguaje|M03|SINCRONA|ABIERTA|26|26|0|100.0|0|5
+COM101|Comprensión y Producción de Lenguaje|T01|SINCRONA|ABIERTA|26|26|0|100.0|0|5
+COM101|Comprensión y Producción de Lenguaje|T02|SINCRONA|CERRADA|26|26|0|100.0|0|5
+COM101|Comprensión y Producción de Lenguaje|T04|SINCRONA|ABIERTA|32|32|0|100.0|0|5
+COM101|Comprensión y Producción de Lenguaje|V01|ASINCRONA|ABIERTA|26|26|0|100.0|0|5
+COM102|Redacción Académica|M03|SINCRONA|ABIERTA|32|32|0|100.0|0|8
+COM102|Redacción Académica|N02|MIXTA|ABIERTA|34|34|0|100.0|0|8
+EST201|Estadística Aplicada|M01|SINCRONA|ABIERTA|35|35|0|100.0|0|3
+EST201|Estadística Aplicada|M02|SINCRONA|ABIERTA|29|29|0|100.0|0|3
+EST201|Estadística Aplicada|T01|SINCRONA|CERRADA|35|35|0|100.0|0|3
+EST201|Estadística Aplicada|V01|ASINCRONA|ABIERTA|34|34|0|100.0|0|3
+EST201|Estadística Aplicada|V02|ASINCRONA|ABIERTA|36|36|0|100.0|0|3
+HUM101|Ética y Ciudadanía|M02|MIXTA|ABIERTA|31|31|0|100.0|0|9
+HUM101|Ética y Ciudadanía|M04|SINCRONA|ABIERTA|31|31|0|100.0|0|9
+HUM101|Ética y Ciudadanía|T01|SINCRONA|ABIERTA|34|34|0|100.0|0|9
+HUM201|Seminario de Investigación Académica|M01|SINCRONA|CERRADA|31|31|0|100.0|0|5
+HUM201|Seminario de Investigación Académica|M02|SINCRONA|ABIERTA|32|32|0|100.0|0|5
+HUM201|Seminario de Investigación Académica|T03|SINCRONA|ABIERTA|26|26|0|100.0|0|5
+MAT101|Matemática Básica|M01|SINCRONA|ABIERTA|26|26|0|100.0|0|7
+MAT101|Matemática Básica|M02|SINCRONA|ABIERTA|34|34|0|100.0|0|7
+MAT101|Matemática Básica|N04|SINCRONA|ABIERTA|34|34|0|100.0|0|7
+MAT101|Matemática Básica|V01|ASINCRONA|ABIERTA|32|32|0|100.0|0|7
+MAT101|Matemática Básica|V02|ASINCRONA|ABIERTA|36|36|0|100.0|0|7
+MAT103|Matemática Discreta|M02|SINCRONA|ABIERTA|29|29|0|100.0|0|5
+MAT103|Matemática Discreta|N02|MIXTA|ABIERTA|33|33|0|100.0|0|5
+MAT103|Matemática Discreta|N03|MIXTA|ABIERTA|30|30|0|100.0|0|5
+MAT103|Matemática Discreta|T03|MIXTA|ABIERTA|27|27|0|100.0|0|5
+PRG101|Fundamentos de Programación|M02|SINCRONA|ABIERTA|37|37|0|100.0|0|6
+PRG101|Fundamentos de Programación|M03|SINCRONA|ABIERTA|32|32|0|100.0|0|6
+PRG101|Fundamentos de Programación|M04|MIXTA|ABIERTA|37|37|0|100.0|0|6
+PRG101|Fundamentos de Programación|N01|MIXTA|ABIERTA|32|32|0|100.0|0|6
+PRG101|Fundamentos de Programación|T02|SINCRONA|ABIERTA|32|32|0|100.0|0|6
+PRG101|Fundamentos de Programación|T04|SINCRONA|ABIERTA|36|36|0|100.0|0|6
+PRG102|Programación Orientada a Objetos|V02|ASINCRONA|ABIERTA|33|33|0|100.0|0|9
+PRG201|Algoritmos y Estructuras de Datos|M01|SINCRONA|ABIERTA|40|40|0|100.0|0|5
+PRG201|Algoritmos y Estructuras de Datos|T01|SINCRONA|ABIERTA|32|32|0|100.0|0|5
+SIS201|Procesos de Negocio|M01|MIXTA|ABIERTA|29|29|0|100.0|0|1
+SIS201|Procesos de Negocio|V01|ASINCRONA|ABIERTA|32|32|0|100.0|0|1
+SIS202|Sistemas de Información Empresarial|M01|SINCRONA|ABIERTA|25|25|0|100.0|0|2
+SIS301|Arquitectura Empresarial|V01|ASINCRONA|ABIERTA|32|32|0|100.0|0|1
+SIS303|Gestión de Proyectos de TI|V01|ASINCRONA|ABIERTA|35|35|0|100.0|0|1
+SIS305|Transformación Digital|M01|MIXTA|ABIERTA|30|30|0|100.0|0|1
+SOP301|Sistemas Operativos|M01|SINCRONA|ABIERTA|42|42|0|100.0|0|2
+SOP301|Sistemas Operativos|T01|SINCRONA|ABIERTA|28|28|0|100.0|0|2
+SWE201|Ingeniería de Requisitos|M01|SINCRONA|ABIERTA|36|36|0|100.0|0|5
+SWE302|Aseguramiento de Calidad de Software|M01|MIXTA|CERRADA|33|33|0|100.0|0|3
+SWE302|Aseguramiento de Calidad de Software|T01|SINCRONA|ABIERTA|30|30|0|100.0|0|3
+SWE303|Desarrollo de Aplicaciones Web|M01|SINCRONA|ABIERTA|28|28|0|100.0|0|3
+SWE303|Desarrollo de Aplicaciones Web|T02|SINCRONA|ABIERTA|30|30|0|100.0|0|3

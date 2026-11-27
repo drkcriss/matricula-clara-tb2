@@ -1,0 +1,46 @@
+﻿caso,descripcion,esperado,obtenido,conforme
+T01,"Matrícula válida: crea cabecera, curso e inscripción inicial","1 cabecera, 1 curso, 1 inscripción vigente, 1 vacante menos",cabeceras=1; cursos=1; inscripción inicial vigente=1; vacantes 2 -> 1,SI
+CP01a,Agregar un segundo curso reutiliza la cabecera del periodo,1 cabecera con 2 cursos,cabeceras=1; cursos en la misma cabecera=2; misma cabecera=sí,SI
+CP01b,Insertar directamente una segunda matrícula del mismo estudiante y periodo,Error 2627 (UNIQUE uq_matricula_1),"Error 2627: Violation of UNIQUE KEY constraint 'uq_matricula_1'. Cannot insert duplicate key in object 'dbo.matricula'. The duplicate key value is (900001, 3).",SI
+CP02a,Matricular el mismo curso por segunda vez (otra sección),Error 52009,Error 52009: El curso ya está en la matrícula del periodo.,SI
+CP02b,Insertar directamente el mismo curso dos veces en el detalle,Error 2627 (UNIQUE uq_detalle_matricula_1),"Error 2627: Violation of UNIQUE KEY constraint 'uq_detalle_matricula_1'. Cannot insert duplicate key in object 'dbo.detalle_matricula'. The duplicate key value is (4037, 1).",SI
+CP03a,Segundo estudiante pide la única vacante ya ocupada,Error 52013,Error 52013: La sección ya no tiene vacantes.,SI
+CP03b,INSERT directo en una sección llena (sin usar el procedimiento),Error 53002 (trigger de cupo),Error 53002: Control de cupo: la inscripción supera la capacidad de la sección.,SI
+CP04,Bloques lunes 18:00-20:00 y lunes 19:00-21:00,Error 52014 (cruce de horario),Error 52014: La sección se cruza con PRG101 ZP1 (lunes 18:00-20:00).,SI
+CP05,Bloques lunes 18:00-20:00 y lunes 20:00-22:00,Compatibles: 2 cursos matriculados,cursos matriculados=2 (18:00-20:00 y 20:00-22:00 del mismo día),SI
+CP06a,Solicitar cambio hacia una sección de otro curso,Error 52108,Error 52108: La sección de destino debe ser del mismo curso y periodo que la de origen.,SI
+CP06b,Solicitar cambio hacia una sección del mismo curso en otro periodo,Error 52108,Error 52108: La sección de destino debe ser del mismo curso y periodo que la de origen.,SI
+CP07a,"Crear A exige B, B exige C y luego C exige A en el mismo plan",Error 53022 en la última fila,Error 53022: Control de prerrequisitos: el prerrequisito crea una dependencia circular entre cursos.,SI
+CP07b,Prerrequisito entre cursos de dos planes distintos,Error 53021,Error 53021: Control de prerrequisitos: los dos cursos deben pertenecer al mismo plan de estudios.,SI
+CP08,Matricular PRG201 con PRG102 aprobado y MAT103 pendiente,Error 52011 que nombra MAT103,Error 52011: Faltan prerrequisitos por aprobar: MAT103.,SI
+CP09,Cambio viable aprobado por el gestor responsable,APROBADA; mismo curso; origen cerrado y destino vigente en el mismo instante; ocupación ajustada,estado=APROBADA; origen cerrado en t=sí; destino vigente con la solicitud=1; solicitud con gestor y fecha=1; cursos del detalle=1; vacantes origen/destino=2/1,SI
+CP10,Fallo simulado tras cerrar el origen y antes de registrar el destino,"ROLLBACK: origen vigente, solicitud PENDIENTE, ningún destino parcial",solicitud 751: error 59999; estado=PENDIENTE; origen vigente=sí; inscripciones de destino=0; transacciones abiertas=0,SI
+CP11,Aprobar por segunda vez una solicitud ya aprobada,1 sola inscripción nueva; segunda llamada con error 52204,inscripciones generadas tras la primera resolución=1; segunda resolución: Error 52204: La solicitud ya tiene un estado final; no se resuelve dos veces.,SI
+CP12a,Abrir una sección SINCRONA sin bloques horarios,Error 53013,Error 53013: Control de oferta: una sección abierta necesita al menos un docente y bloques horarios acordes con su tipo de dictado.,SI
+CP12b,Abrir una sección ASINCRONA que tiene un bloque horario,Error 53013,Error 53013: Control de oferta: una sección abierta necesita al menos un docente y bloques horarios acordes con su tipo de dictado.,SI
+CP12c,Abrir una sección sin docente asignado,Error 53013,Error 53013: Control de oferta: una sección abierta necesita al menos un docente y bloques horarios acordes con su tipo de dictado.,SI
+CP13,Bajar la capacidad a menos de las inscripciones vigentes,Error 53011; capacidad sin cambio,sección 648 con 42 inscritos; capacidad sigue en 42. Error 53011: Control de oferta: la capacidad no puede ser menor que las inscripciones vigentes de la sección.,SI
+CP14a,El estudiante B solicita cambiar una inscripción del estudiante A,Error 52104,Error 52104: La inscripción de origen pertenece a otro estudiante.,SI
+CP14b,El estudiante B cancela una solicitud del estudiante A,Error 52123,Error 52123: La solicitud pertenece a otro estudiante.,SI
+CP15,El titular cancela una solicitud ya aprobada,Error 52124; estado final sin cambio,solicitud 740 sigue APROBADA. Error 52124: Solo se cancela una solicitud pendiente; esta ya tiene un estado final.,SI
+CP16a,UPDATE directo a APROBADA sin gestor,Error 547 (CHECK ck_solicitud_cambio_responsable_coherente),"Error 547: The UPDATE statement conflicted with the CHECK constraint ""ck_solicitud_cambio_responsable_coherente"". The conflict occurred in database ""MatriculaClara_TB2_Dev"", table ""dbo.solicitud_cambio"".",SI
+CP16b,Resolver con el procedimiento sin indicar gestor,Error 52206,Error 52206: Solo un gestor de matrícula registrado puede resolver solicitudes.,SI
+CP17a,El propio estudiante intenta aprobar su solicitud (su id no es de un gestor),Error 52206,Error 52206: Solo un gestor de matrícula registrado puede resolver solicitudes.,SI
+CP17b,Un gestor que no responde por ninguna de las dos secciones intenta resolver,Error 52207,Error 52207: El gestor no es responsable de la sección de origen ni de la de destino.,SI
+X01,Matricular después del cierre de la ventana (25 de agosto),Error 52004,Error 52004: La operación está fuera de la ventana de matrícula del periodo.,SI
+X02,Sexto curso que lleva la matrícula de 20.0 a 23.0 créditos (límite 22.0),Error 52012,Error 52012: El curso supera el límite de créditos del periodo: 20.0 matriculados + 3.0 del curso > 22.0.,SI
+X03,"Matricular CCO101 con el plan ISW-2026, que no lo incluye",Error 52008,Error 52008: El curso de la sección no pertenece al plan de estudios de la matrícula.,SI
+X04,Matricular un curso que el estudiante ya aprobó,Error 52010,Error 52010: El estudiante ya aprobó este curso.,SI
+X05a,Matricular en una sección en BORRADOR,Error 52003,Error 52003: La sección no está abierta para matrícula.,SI
+X05b,INSERT directo de una inscripción en una sección CERRADA,Error 53001 (trigger de cupo),Error 53001: Control de cupo: solo se inscribe en secciones abiertas.,SI
+X06,Segunda solicitud mientras la primera sigue pendiente,Error 52111,Error 52111: Ya existe una solicitud pendiente para esta inscripción.,SI
+X07,Aprobar cuando otro estudiante ocupó la última vacante del destino,RECHAZADA con motivo de vacantes; inscripción original intacta,"estado=RECHAZADA; motivo=""La sección de destino no tiene vacantes disponibles.""; origen vigente=sí; inscripciones nuevas=0",SI
+X08,Aprobar un destino (lunes 21:00-23:00) que se cruza con MAT101 (lunes 20:00-22:00),RECHAZADA con motivo de cruce; el curso que se mueve no cuenta como cruce,"estado=RECHAZADA; motivo=""La sección de destino se cruza con MAT101 ZP5 (lunes 20:00-22:00).""; origen vigente=sí",SI
+X09a,Rechazar con el motivo en blanco,Error 52202,Error 52202: El rechazo requiere un motivo de resolución.,SI
+X09b,Rechazo con motivo por el gestor responsable,"RECHAZADA con gestor, fecha y motivo; inscripción intacta",estado=RECHAZADA; rechazo con gestor y fecha=1; origen vigente=sí,SI
+X10a,DELETE de una inscripción,Error 53003 (trigger de historial),Error 53003: Historial protegido: las inscripciones no se eliminan.,SI
+X10b,UPDATE de una inscripción histórica (ya cerrada),Error 53005 (trigger de historial),Error 53005: Historial protegido: una inscripción solo admite el cierre de su vigencia (fecha_fin).,SI
+X10c,DELETE de una solicitud rechazada,Error 53006 (trigger de resolución),Error 53006: Resolución protegida: las solicitudes no se eliminan; se cancelan o se resuelven.,SI
+X10d,UPDATE de una solicitud que ya tiene estado final,Error 53008 (trigger de resolución),"Error 53008: Resolución protegida: solo una solicitud pendiente cambia de estado, sin alterar su origen, destino, fecha ni motivo.",SI
+X11,El titular cancela su solicitud pendiente,"CANCELADA, sin gestor, con fecha; inscripción intacta",cancelada sin gestor y con fecha=1; origen vigente=sí,SI
+X12,Dos solicitudes pendientes del mismo estudiante; la segunda se cruza con el destino de la primera,Reporte: VIABLE y CRUCE_DE_HORARIO; aprobación real: APROBADA y RECHAZADA,"reporte: 1.ª=VIABLE; 2.ª=CRUCE_DE_HORARIO (""Se cruza con PRG101 ZP7 (martes 18:00-20:00).""); aprobación real: 1.ª=APROBADA; 2.ª=RECHAZADA",SI

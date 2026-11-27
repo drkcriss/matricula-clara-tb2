@@ -1,0 +1,10 @@
+fecha|evento|detalle
+-----|------|-------
+2026-08-05 18:53|Curso matriculado|COM102 en la sección N03
+2026-08-05 18:54|Curso matriculado|SWE201 en la sección N01
+2026-08-05 18:55|Curso matriculado|ARQ201 en la sección V01
+2026-08-05 18:56|Curso matriculado|PRG201 en la sección V01
+2026-08-05 18:57|Curso matriculado|BDD201 en la sección N02
+2026-08-17 11:38|Solicitud de cambio|Solicitud 741: PRG201 de V01 a T03
+2026-08-19 08:16|Solicitud aprobada|Solicitud 741 resuelta por el gestor G001
+2026-08-19 08:16|Nueva sección vigente|PRG201 pasa a la sección T03

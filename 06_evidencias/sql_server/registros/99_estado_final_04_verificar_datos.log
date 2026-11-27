@@ -1,0 +1,25 @@
+Changed database context to 'MatriculaClara_TB2_Dev'.
+codigo|regla|descripcion|incumplimientos
+------|-----|-----------|---------------
+V01|RN05|Secciones con más inscritos vigentes que capacidad|0
+V02|RN08|Cursos matriculados sin exactamente una inscripción vigente|0
+V03|RN08|Cursos matriculados sin exactamente una inscripción inicial|0
+V04|RN06|Pares de bloques vigentes que se cruzan en una misma matrícula|0
+V05|RN07|Matrículas que superan el límite de créditos del periodo|0
+V06|RN03|Cursos matriculados que no pertenecen al plan aplicado|0
+V07|RN04|Cursos matriculados con algún prerrequisito sin aprobar|0
+V08|RN04|Cursos matriculados que ya estaban aprobados|0
+V09|RN09|Solicitudes con destino de otro curso o periodo, o igual al origen|0
+V10|RN11|Solicitudes cuyo número de inscripciones generadas no corresponde a su estado|0
+V11|RN08|Cambios aprobados con hueco, superposición, otro curso o destino distinto|0
+V12|RN12|Secciones abiertas sin docente o con bloques incoherentes con su tipo|0
+V13|RN02|Cursos confirmados fuera de la ventana de matrícula|0
+V14|RN09|Solicitudes registradas o resueltas fuera de la ventana de cambios|0
+V15|RN03|Prerrequisitos entre cursos de planes distintos|0
+V16|RN03|Cursos que dependen de sí mismos a través de otros|0
+V17|RN02|Matrículas sin ningún curso|0
+V18|RN13|Resoluciones registradas por un gestor ajeno a las dos secciones|0
+reglas_verificadas|reglas_sin_incumplimientos|incumplimientos_totales
+------------------|--------------------------|-----------------------
+18|18|0
+DATOS_COHERENTES_CON_LAS_REGLAS_DE_NEGOCIO

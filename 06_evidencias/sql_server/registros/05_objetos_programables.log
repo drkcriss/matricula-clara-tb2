@@ -1,0 +1,11 @@
+Changed database context to 'MatriculaClara_TB2_Dev'.
+tipo|cantidad
+----|--------
+SEQUENCE_OBJECT|4
+SQL_INLINE_TABLE_VALUED_FUNCTION|3
+SQL_SCALAR_FUNCTION|3
+SQL_STORED_PROCEDURE|7
+SQL_TRIGGER|5
+
+(5 rows affected)
+OBJETOS_PROGRAMABLES_CREADOS

@@ -1,0 +1,163 @@
+{
+ "total_de_secciones": 42,
+ "primeras_8": [
+  {
+   "curso": {
+    "codigo": "ADM101"
+   },
+   "codigo_seccion": "N01",
+   "vacantes_referenciales": {
+    "valor": 10
+   },
+   "bloques": [
+    {
+     "dia": "lunes",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    },
+    {
+     "dia": "jueves",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "ADM101"
+   },
+   "codigo_seccion": "N02",
+   "vacantes_referenciales": {
+    "valor": 5
+   },
+   "bloques": [
+    {
+     "dia": "miércoles",
+     "hora_inicio": "19:00",
+     "hora_fin": "21:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "CCO101"
+   },
+   "codigo_seccion": "N02",
+   "vacantes_referenciales": {
+    "valor": 3
+   },
+   "bloques": [
+    {
+     "dia": "lunes",
+     "hora_inicio": "19:00",
+     "hora_fin": "21:00"
+    },
+    {
+     "dia": "miércoles",
+     "hora_inicio": "19:00",
+     "hora_fin": "21:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "CCO201"
+   },
+   "codigo_seccion": "N01",
+   "vacantes_referenciales": {
+    "valor": 15
+   },
+   "bloques": [
+    {
+     "dia": "lunes",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    },
+    {
+     "dia": "miércoles",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "COM101"
+   },
+   "codigo_seccion": "N02",
+   "vacantes_referenciales": {
+    "valor": 9
+   },
+   "bloques": [
+    {
+     "dia": "miércoles",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "COM101"
+   },
+   "codigo_seccion": "N03",
+   "vacantes_referenciales": {
+    "valor": 3
+   },
+   "bloques": [
+    {
+     "dia": "lunes",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    },
+    {
+     "dia": "miércoles",
+     "hora_inicio": "21:00",
+     "hora_fin": "23:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "COM101"
+   },
+   "codigo_seccion": "N04",
+   "vacantes_referenciales": {
+    "valor": 7
+   },
+   "bloques": [
+    {
+     "dia": "lunes",
+     "hora_inicio": "18:00",
+     "hora_fin": "20:00"
+    },
+    {
+     "dia": "viernes",
+     "hora_inicio": "18:00",
+     "hora_fin": "20:00"
+    }
+   ]
+  },
+  {
+   "curso": {
+    "codigo": "COM102"
+   },
+   "codigo_seccion": "N01",
+   "vacantes_referenciales": {
+    "valor": 7
+   },
+   "bloques": [
+    {
+     "dia": "lunes",
+     "hora_inicio": "19:00",
+     "hora_fin": "21:00"
+    },
+    {
+     "dia": "jueves",
+     "hora_inicio": "19:00",
+     "hora_fin": "21:00"
+    }
+   ]
+  }
+ ]
+}

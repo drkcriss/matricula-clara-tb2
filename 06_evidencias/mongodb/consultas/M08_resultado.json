@@ -1,0 +1,18 @@
+[
+ {
+  "solicitudes": 69,
+  "aprobadas": 43,
+  "rechazadas": 14,
+  "categoria": "SALUD",
+  "archivo": "constancia_medica.pdf",
+  "tamano_promedio_kb": 313
+ },
+ {
+  "solicitudes": 118,
+  "aprobadas": 73,
+  "rechazadas": 26,
+  "categoria": "TRABAJO",
+  "archivo": "constancia_laboral.pdf",
+  "tamano_promedio_kb": 283
+ }
+]

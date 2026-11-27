@@ -1,0 +1,6 @@
+tramo|estudiantes|porcentaje|creditos_minimos|creditos_maximos
+-----|-----------|----------|----------------|----------------
+1. En el límite (21 a 22)|100|6.5|21.0|22.0
+2. Carga completa (17 a 20.5)|824|53.4|17.0|20.5
+3. Carga media (12 a 16.5)|417|27.0|12.0|16.5
+4. Carga parcial (menos de 12)|203|13.1|3.0|11.5

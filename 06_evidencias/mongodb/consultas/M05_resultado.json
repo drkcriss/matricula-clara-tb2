@@ -1,0 +1,85 @@
+{
+ "total_de_solicitudes": 31,
+ "primeras_8": [
+  {
+   "id_solicitud_cambio": 748,
+   "total_eventos": 3,
+   "estudiante": "E20260119",
+   "curso": "MAT103",
+   "origen": "T03",
+   "destino": "M03",
+   "motivo": "GRUPO_DE_ESTUDIO",
+   "registrada": "2026-08-17 17:41"
+  },
+  {
+   "id_solicitud_cambio": 751,
+   "total_eventos": 3,
+   "estudiante": "E20260205",
+   "curso": "PRG102",
+   "origen": "T01",
+   "destino": "N02",
+   "motivo": "SALUD",
+   "registrada": "2026-08-17 18:14"
+  },
+  {
+   "id_solicitud_cambio": 755,
+   "total_eventos": 3,
+   "estudiante": "E20250005",
+   "curso": "SWE201",
+   "origen": "M02",
+   "destino": "T02",
+   "motivo": "SALUD",
+   "registrada": "2026-08-17 21:47"
+  },
+  {
+   "id_solicitud_cambio": 756,
+   "total_eventos": 3,
+   "estudiante": "E20260239",
+   "curso": "MAT101",
+   "origen": "N01",
+   "destino": "M03",
+   "motivo": "SALUD",
+   "registrada": "2026-08-17 22:39"
+  },
+  {
+   "id_solicitud_cambio": 760,
+   "total_eventos": 3,
+   "estudiante": "E20240314",
+   "curso": "BDD302",
+   "origen": "T01",
+   "destino": "T02",
+   "motivo": "PREFERENCIA_HORARIO",
+   "registrada": "2026-08-18 01:37"
+  },
+  {
+   "id_solicitud_cambio": 762,
+   "total_eventos": 3,
+   "estudiante": "E20250015",
+   "curso": "MAT201",
+   "origen": "T01",
+   "destino": "N01",
+   "motivo": "FAMILIAR",
+   "registrada": "2026-08-18 02:24"
+  },
+  {
+   "id_solicitud_cambio": 765,
+   "total_eventos": 3,
+   "estudiante": "E20240332",
+   "curso": "PRG201",
+   "origen": "T01",
+   "destino": "V01",
+   "motivo": "TRASLADO",
+   "registrada": "2026-08-18 03:22"
+  },
+  {
+   "id_solicitud_cambio": 767,
+   "total_eventos": 3,
+   "estudiante": "E20250123",
+   "curso": "SWE303",
+   "origen": "M01",
+   "destino": "T01",
+   "motivo": "TRABAJO",
+   "registrada": "2026-08-18 03:50"
+  }
+ ]
+}

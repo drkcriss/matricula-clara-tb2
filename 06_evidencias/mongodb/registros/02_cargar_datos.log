@@ -1,0 +1,56 @@
+[
+  {
+    coleccion: 'oferta_seccion',
+    leidos: 263,
+    insertados: 263,
+    en_la_coleccion: 263
+  },
+  {
+    coleccion: 'expediente_solicitud',
+    leidos: 856,
+    insertados: 856,
+    en_la_coleccion: 856
+  },
+  {
+    coleccion: 'evento_solicitud',
+    leidos: 3498,
+    insertados: 3498,
+    en_la_coleccion: 3498
+  }
+]
+{
+  eventos_sin_expediente_o_con_total_distinto: 0,
+  expedientes_por_estado: [
+    {
+      _id: 'APROBADA',
+      n: 509
+    },
+    {
+      _id: 'CANCELADA',
+      n: 74
+    },
+    {
+      _id: 'PENDIENTE',
+      n: 85
+    },
+    {
+      _id: 'RECHAZADA',
+      n: 188
+    }
+  ],
+  secciones_por_estado: [
+    {
+      _id: 'ABIERTA',
+      n: 248
+    },
+    {
+      _id: 'BORRADOR',
+      n: 9
+    },
+    {
+      _id: 'CERRADA',
+      n: 6
+    }
+  ]
+}
+CARGA_COMPLETA

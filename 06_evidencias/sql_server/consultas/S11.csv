@@ -1,0 +1,11 @@
+﻿curso,nombre,matriculados,secciones,capacidad_total,ocupacion_pct
+ADM101,Fundamentos de Gestión Empresarial,343,12,366,93.7
+COM101,Comprensión y Producción de Lenguaje,362,13,392,92.3
+MAT103,Matemática Discreta,281,10,317,88.6
+MAT101,Matemática Básica,362,13,410,88.3
+EST201,Estadística Aplicada,231,8,276,83.7
+PRG101,Fundamentos de Programación,361,12,432,83.6
+ING101,Introducción a la Ingeniería,268,9,321,83.5
+SWE302,Aseguramiento de Calidad de Software,150,5,184,81.5
+SWE201,Ingeniería de Requisitos,170,6,209,81.3
+HUM201,Seminario de Investigación Académica,213,8,265,80.4

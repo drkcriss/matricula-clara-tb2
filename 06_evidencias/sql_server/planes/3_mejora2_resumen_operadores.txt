@@ -1,0 +1,41 @@
+### 3_mejora2_consulta_A.sqlplan
+SENTENCIA (costo estimado 0.00333476): SELECT COUNT(*) AS inscritos_vigentes FROM dbo.inscripcion_seccion WHERE id_seccion = @id_seccion AND fecha_fi
+  Compute Scalar  filas est.=1 reales=0 ejec.=0 lecturas=0 costo=0.00333476
+  |  Stream Aggregate (Aggregate)  filas est.=1 reales=1 ejec.=1 lecturas=0 costo=0.00333476
+  |  |  Index Seek [inscripcion_seccion.ix_inscripcion_seccion_seccion_vigente]  filas est.=27 reales=24 ejec.=1 lecturas=2 costo=0.00331285
+### 3_mejora2_aux2.sqlplan
+SENTENCIA (costo estimado 0.0032831): SELECT @id_periodo = id_periodo_academico         FROM dbo.periodo_academico         WHERE codigo = @codigo_pe
+  Index Seek [periodo_academico.uq_periodo_academico_1]  filas est.=1 reales=1 ejec.=1 lecturas=2 costo=0.0032831
+### 3_mejora2_consulta_B.sqlplan
+SENTENCIA (costo estimado 0.514253): SELECT c.codigo AS curso, c.nombre AS nombre_curso, s.codigo AS seccion, s.tipo_dictado, s.estado,            
+  INDICE FALTANTE sugerido por el optimizador (impacto 12.4083%): [inscripcion_seccion] -> EQUALITY: [fecha_fin]
+  Sort  filas est.=67 reales=73 ejec.=1 lecturas=0 costo=0.514253
+  |  Compute Scalar  filas est.=67 reales=0 ejec.=0 lecturas=0 costo=0.502253
+  |  |  Nested Loops (Inner Join)  filas est.=67 reales=73 ejec.=1 lecturas=0 costo=0.502247
+  |  |  |  Merge Join (Right Outer Join)  filas est.=67 reales=73 ejec.=1 lecturas=0 costo=0.181087
+  |  |  |  |  Compute Scalar  filas est.=78 reales=0 ejec.=0 lecturas=0 costo=0.0428618
+  |  |  |  |  |  Stream Aggregate (Aggregate)  filas est.=78 reales=70 ejec.=1 lecturas=0 costo=0.0428618
+  |  |  |  |  |  |  Sort  filas est.=85 reales=85 ejec.=1 lecturas=0 costo=0.0427716
+  |  |  |  |  |  |  |  Clustered Index Scan [solicitud_cambio.pk_solicitud_cambio]  filas est.=85 reales=85 ejec.=1 lecturas=38 costo=0.0301495
+  |  |  |  |  Filter  filas est.=67 reales=73 ejec.=1 lecturas=0 costo=0.132309
+  |  |  |  |  |  Compute Scalar  filas est.=224 reales=0 ejec.=0 lecturas=0 costo=0.132089
+  |  |  |  |  |  |  Compute Scalar  filas est.=224 reales=0 ejec.=0 lecturas=0 costo=0.132067
+  |  |  |  |  |  |  |  Merge Join (Left Outer Join)  filas est.=224 reales=254 ejec.=1 lecturas=0 costo=0.132045
+  |  |  |  |  |  |  |  |  Sort  filas est.=224 reales=254 ejec.=1 lecturas=0 costo=0.0455814
+  |  |  |  |  |  |  |  |  |  Merge Join (Inner Join)  filas est.=224 reales=254 ejec.=1 lecturas=0 costo=0.0314846
+  |  |  |  |  |  |  |  |  |  |  Clustered Index Scan [curso.pk_curso]  filas est.=47 reales=47 ejec.=1 lecturas=3 costo=0.0033337
+  |  |  |  |  |  |  |  |  |  |  Sort  filas est.=224 reales=254 ejec.=1 lecturas=0 costo=0.0219553
+  |  |  |  |  |  |  |  |  |  |  |  Clustered Index Scan [seccion.pk_seccion]  filas est.=224 reales=254 ejec.=1 lecturas=7 costo=0.00699076
+  |  |  |  |  |  |  |  |  Compute Scalar  filas est.=669 reales=0 ejec.=0 lecturas=0 costo=0.0789614
+  |  |  |  |  |  |  |  |  |  Stream Aggregate (Aggregate)  filas est.=669 reales=669 ejec.=1 lecturas=0 costo=0.0789614
+  |  |  |  |  |  |  |  |  |  |  Index Scan [inscripcion_seccion.ix_inscripcion_seccion_seccion_vigente]  filas est.=18252 reales=18252 ejec.=1 lecturas=52 costo=0.0589148
+  |  |  |  Compute Scalar  filas est.=1 reales=0 ejec.=0 lecturas=0 costo=0.320878
+  |  |  |  |  Stream Aggregate (Aggregate)  filas est.=1 reales=73 ejec.=73 lecturas=0 costo=0.320878
+  |  |  |  |  |  Filter  filas est.=2 reales=337 ejec.=73 lecturas=0 costo=0.320767
+  |  |  |  |  |  |  Nested Loops (Left Outer Join)  filas est.=6 reales=555 ejec.=73 lecturas=0 costo=0.320388
+  |  |  |  |  |  |  |  Filter  filas est.=6 reales=555 ejec.=73 lecturas=0 costo=0.0684368
+  |  |  |  |  |  |  |  |  Index Spool (Eager Spool)  filas est.=6 reales=622 ejec.=73 lecturas=1541 costo=0.0682274
+  |  |  |  |  |  |  |  |  |  Clustered Index Scan [seccion.pk_seccion]  filas est.=678 reales=678 ejec.=1 lecturas=7 costo=0.00699076
+  |  |  |  |  |  |  |  Compute Scalar  filas est.=1 reales=0 ejec.=0 lecturas=0 costo=0.250152
+  |  |  |  |  |  |  |  |  Stream Aggregate (Aggregate)  filas est.=1 reales=555 ejec.=555 lecturas=0 costo=0.250152
+  |  |  |  |  |  |  |  |  |  Index Seek [inscripcion_seccion.ix_inscripcion_seccion_seccion_vigente]  filas est.=27 reales=15396 ejec.=555 lecturas=1148 costo=0.237094

@@ -1,0 +1,9 @@
+﻿seccion,tipo_dictado,capacidad,vacantes,horario,docentes,gestor
+M01,SINCRONA,43,19,"lun 11:00-13:00, jue 11:00-13:00",Leonardo Valencia Díaz,G002
+T03,SINCRONA,37,16,"mar 17:00-19:00, sáb 17:00-19:00",Héctor Paredes Calderón,G002
+V01,ASINCRONA,45,16,sin bloques de asistencia,Héctor Vega Romero,G002
+N02,SINCRONA,33,15,"mar 18:00-20:00, sáb 18:00-20:00",Mariana Montoya Tapia,G002
+T04,SINCRONA,40,15,"mar 15:00-17:00, vie 15:00-17:00",Héctor Paredes Calderón,G002
+T01,MIXTA,33,10,vie 13:00-15:00,Samuel Huamán Campos; Melissa Peña Reyes,G002
+M03,MIXTA,34,8,lun 11:00-13:00,Samuel Huamán Campos,G002
+N01,SINCRONA,41,3,"jue 21:00-23:00, sáb 21:00-23:00",Héctor Vega Romero,G002

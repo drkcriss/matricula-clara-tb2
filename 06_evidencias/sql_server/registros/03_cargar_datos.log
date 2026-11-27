@@ -1,0 +1,21 @@
+Changed database context to 'MatriculaClara_TB2_Dev'.
+tabla|filas_esperadas|filas_cargadas
+-----|---------------|--------------
+antecedente_academico|21854|21854
+asignacion_docente|744|744
+bloque_horario|1052|1052
+carrera|3|3
+curso|47|47
+curso_plan|120|120
+detalle_matricula|18252|18252
+docente|120|120
+estudiante|1800|1800
+gestor_matricula|8|8
+inscripcion_seccion|18761|18761
+matricula|4032|4032
+periodo_academico|3|3
+plan_estudio|4|4
+prerrequisito|111|111
+seccion|678|678
+solicitud_cambio|856|856
+CARGA_COMPLETA: 68445 filas en 17 tablas

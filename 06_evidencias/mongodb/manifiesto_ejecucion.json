@@ -1,0 +1,52 @@
+{
+ "inicio": "2026-11-26T19:31:57",
+ "uri": "mongodb://127.0.0.1:27018",
+ "entorno": {
+  "mongodb": "9.0.8",
+  "mongosh": "2.14.1",
+  "motor": "wiredTiger"
+ },
+ "validacion": {
+  "casos": 23,
+  "conformes": 23
+ },
+ "contraste_con_sql_server": [
+  {
+   "dato": "APROBADA",
+   "sql_server": 509,
+   "mongodb": 509,
+   "coincide": "SI"
+  },
+  {
+   "dato": "CANCELADA",
+   "sql_server": 74,
+   "mongodb": 74,
+   "coincide": "SI"
+  },
+  {
+   "dato": "PENDIENTE",
+   "sql_server": 85,
+   "mongodb": 85,
+   "coincide": "SI"
+  },
+  {
+   "dato": "RECHAZADA",
+   "sql_server": 188,
+   "mongodb": 188,
+   "coincide": "SI"
+  },
+  {
+   "dato": "SECCIONES",
+   "sql_server": 263,
+   "mongodb": 263,
+   "coincide": "SI"
+  },
+  {
+   "dato": "VACANTES",
+   "sql_server": 1831,
+   "mongodb": 1831,
+   "coincide": "SI"
+  }
+ ],
+ "fin": "2026-11-26T19:32:02"
+}

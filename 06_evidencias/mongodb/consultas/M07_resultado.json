@@ -1,0 +1,62 @@
+{
+ "historial_completo": [
+  {
+   "secuencia": 1,
+   "tipo": "REGISTRO",
+   "detalle": "El estudiante registró la solicitud de cambio de sección.",
+   "canal": "PORTAL",
+   "rol": "ESTUDIANTE",
+   "fecha": "2026-08-17 11:38"
+  },
+  {
+   "secuencia": 2,
+   "tipo": "NOTIFICACION",
+   "detalle": "Se envió al estudiante la constancia de registro de la solicitud.",
+   "canal": "CORREO",
+   "rol": "SISTEMA",
+   "fecha": "2026-08-17 11:38"
+  },
+  {
+   "secuencia": 3,
+   "tipo": "APORTE_ACADEMICO",
+   "detalle": "El docente de la sección de origen aportó información académica para la revisión.",
+   "rol": "DOCENTE",
+   "fecha": "2026-08-17 15:18",
+   "observacion_docente": "La sección de origen tiene una actividad grupal en curso; conviene coordinar la entrega."
+  },
+  {
+   "secuencia": 4,
+   "tipo": "RESOLUCION",
+   "detalle": "El gestor aprobó la solicitud y se registró la nueva inscripción.",
+   "resultado": "APROBADA",
+   "rol": "GESTOR",
+   "fecha": "2026-08-19 08:16"
+  },
+  {
+   "secuencia": 5,
+   "tipo": "NOTIFICACION",
+   "detalle": "Se notificó al estudiante el resultado de la solicitud.",
+   "canal": "CORREO",
+   "rol": "SISTEMA",
+   "fecha": "2026-08-19 08:17"
+  }
+ ],
+ "expediente": {
+  "estado_referencial": "APROBADA",
+  "total_eventos": 5,
+  "eventos_recientes": [
+   {
+    "secuencia": 5,
+    "tipo": "NOTIFICACION"
+   },
+   {
+    "secuencia": 4,
+    "tipo": "RESOLUCION"
+   },
+   {
+    "secuencia": 3,
+    "tipo": "APORTE_ACADEMICO"
+   }
+  ]
+ }
+}

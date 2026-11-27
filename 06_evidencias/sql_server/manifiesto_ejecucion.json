@@ -1,0 +1,16 @@
+{
+ "inicio": "2026-11-27T12:47:13",
+ "entorno": {
+  "version": "17.0.1000.7",
+  "edicion": "Standard Developer Edition (64-bit)",
+  "servidor": "DESKTOP-3RENTTI",
+  "base": "MatriculaClara_TB2_Dev",
+  "inicio_sesion": "DESKTOP-3RENTTI\\USER",
+  "fecha_servidor": "2026-11-27 12:47:32"
+ },
+ "pruebas": {
+  "casos": 45,
+  "conformes": 45
+ },
+ "fin": "2026-11-27T12:48:07"
+}
